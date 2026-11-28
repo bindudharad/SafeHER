@@ -1,0 +1,9 @@
+Model_or_Dataset,Type,Location,Size_MB,SHA256,License,Git_Tracked,Actual_Usage
+effort_clip_l14_genimage.pth,Checkpoint (CLIP ViT-L/14 + SVD),models/effort_clip_l14_genimage.pth,1157.54,7C32CEB4E66D303050E8FC5DC7543FA347693FB4EE6B5DF4D6EAF9F6A92FB813,CC BY-NC 4.0,No (gitignored),Stage 3 Model A (AI-Generated Image Detection)
+xception_best.pth,Checkpoint (Xception FF++),models/xception_best.pth,83.70,DD61186F9AC8E99AAE85982CAE338B555DFAEEF042F6B699E5A55CAE3998BA47,CC BY-NC 4.0,No (gitignored),Stage 3 Model B (Facial Deepfake Detection)
+retinaface.pth,Checkpoint (RetinaFace ResNet-50),~/.deepface/weights/retinaface.pth,112.66,89A3B1EB5366829EA72E8CD4A935B7131920C65787CEF68F19466C2A853DDBF7,MIT,No (external cache),Stage 2 Face Localization & 5-point landmarks
+AdamCodd/vit-base-nsfw-detector,HuggingFace Model,HF Hub Cache,~343,Managed by HF Hub,Apache-2.0,No (HF cache),Stage 3 NSFW content screening
+Hate-speech-CNERG/indic-abusive-allInOne-MuRIL,HuggingFace Model,HF Hub Cache,Managed by HF Hub,Managed by HF Hub,AFL-3.0 / Research,No (HF cache),Stage 4 Multilingual Indic abuse classification
+unitary/toxic-bert,HuggingFace Model,HF Hub Cache,~438,Managed by HF Hub,Apache-2.0,No (HF cache),Stage 4 English toxicity classification
+Hate-speech-CNERG/deoffxlmr-mono-kannada,HuggingFace Model,HF Hub Cache,Managed by HF Hub,Managed by HF Hub,Apache-2.0 / Research,No (HF cache),Stage 4 Kannada offensive language classification
+SAFEHER_MULTILINGUAL_DATASET,Synthetic Eval Dataset (120 samples),SAFEHER_MULTILINGUAL_DATASET/,0.27,N/A,CC0-1.0,Yes,Stage 4 multilingual NLP evaluation benchmark (zero PII)

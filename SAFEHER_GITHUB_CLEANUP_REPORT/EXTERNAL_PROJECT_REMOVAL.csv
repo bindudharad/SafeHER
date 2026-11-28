@@ -1,0 +1,10 @@
+Project_or_Folder,Category,Previous_Location,Action_Taken,Reason,Preserved_Outside_Repo
+zsure_reference,Scraped External Website,zsure_reference/,Removed (git rm -rf),Scraped copy of https://zsure.in/ via Sitepeel; unrelated third-party branding/assets,No (not required)
+zsure_preview.html,External Branding Preview,frontend/public/zsure_preview.html,Removed (git rm),Third-party ZSure preview page in public assets,No (not required)
+holographic-card (root),Duplicate 3D Prototype,holographic-card/,Removed (git rm -rf),Standalone duplicate; integrated version lives in frontend/src/components/3d/holographic-card/,Yes (in frontend/src/components/3d/)
+spiral-galaxy (root),Duplicate 3D Prototype,spiral-galaxy/,Removed (git rm -rf),Standalone duplicate; integrated version lives in frontend/src/components/3d/spiral-galaxy/,Yes (in frontend/src/components/3d/)
+triangle-led-front (root),Unused 3D Prototype,triangle-led-front/,Removed (git rm -rf),Unreferenced WebGPU prototype not imported by frontend,No (not required)
+Legacy sk1 scripts,Early Prototypes,backend/*_sk1.py & index_sk1.html,Removed (git rm),Unused Member 1 early prototype scripts replaced by backend/app.py,No
+SAFEHER_*_REPORT & reports/,Development Audit Artifacts,SAFEHER_*_REPORT/ & reports/,Removed (git rm -rf),Stage/audit logs and screenshots superseded by clean docs/ and external SAFEHER-AUDIT-REPORTS,Yes (C:\Projects\SafeHER\SAFEHER-AUDIT-REPORTS)
+Redundant root compliance docs,Duplicate Markdown Reports,C2PA_LICENSE_COMPLIANCE.md / FORENSIC_* / SAFEHER_PRETRAINED_MODEL_CATALOG.md,Removed (git rm),Consolidated into THIRD_PARTY_NOTICES.md and MODEL_PROVENANCE.md,Yes (in consolidated root docs)
+SafeHER-Research (11 cloned repos),External Research Clones,C:\Projects\SafeHER\SafeHER-Research\,Retained Outside Repo,Already outside application Git root; untouched,Yes (C:\Projects\SafeHER\SafeHER-Research)

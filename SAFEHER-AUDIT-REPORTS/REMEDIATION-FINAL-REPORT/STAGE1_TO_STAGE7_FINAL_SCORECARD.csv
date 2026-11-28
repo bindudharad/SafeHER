@@ -1,0 +1,57 @@
+Stage,Requirement_ID,Requirement_Description,Weight,Pre_Audit_Score,Post_Fix_Score,Verification_Coverage,Status,Remediation_Notes
+Stage 0,S0-REQ-01,Git baseline snapshot verification,1.0,1.0,1.0,1.0,Verified Complete,Commit 2be34a8 verified and preserved
+Stage 0,S0-REQ-02,Database backup and baseline reports,1.0,1.0,1.0,1.0,Verified Complete,Pre-remediation 1.25GB snapshot verified
+Stage 0,S0-REQ-03,Research repositories inventory,1.0,1.0,1.0,1.0,Verified Complete,All 11 reference repos intact
+Stage 1,S1-REQ-01,AES-256-GCM Envelope Encryption,1.0,1.0,1.0,1.0,Verified Complete,Ephemeral 256-bit CSPRNG DEK per file
+Stage 1,S1-REQ-02,Master KEK Provider and Key Management,1.0,1.0,1.0,1.0,Verified Complete,Hardened to forbid auto-generation in production
+Stage 1,S1-REQ-03,RSA-PSS SHA-256 Digital Signatures,1.0,1.0,1.0,1.0,Verified Complete,2048-bit custody signatures
+Stage 1,S1-REQ-04,Atomic Encrypted Disk Storage,1.0,1.0,1.0,1.0,Verified Complete,0600 POSIX permissions on .enc files
+Stage 1,S1-REQ-05,Pure In-Memory Decryption Pipeline,1.0,1.0,1.0,1.0,Verified Complete,Zero plaintext touches disk during analysis
+Stage 1,S1-REQ-06,Tamper Detection and AAD Verification,1.0,1.0,1.0,1.0,Verified Complete,InvalidTag raised on ciphertext bitflips
+Stage 1,S1-REQ-07,Legacy Plaintext Migration CLI,1.0,1.0,1.0,1.0,Verified Complete,Dry-run and live migration validated
+Stage 1,S1-REQ-08,Multi-Tenant Path Traversal Defense,1.0,1.0,1.0,1.0,Verified Complete,Basename validation against storage dir
+Stage 2,S2-REQ-01,Official C2PA Python SDK Integration,1.0,1.0,1.0,1.0,Verified Complete,c2pa-python SDK in-memory stream parser
+Stage 2,S2-REQ-02,C2PA 5-State Status Differentiation,1.0,1.0,1.0,1.0,Verified Complete,valid invalid absent unsupported error
+Stage 2,S2-REQ-03,Pretrained RetinaFace Localization,1.0,1.0,1.0,1.0,Verified Complete,ResNet-50 PyTorch checkpoint loaded
+Stage 2,S2-REQ-04,RetinaFace Landmark Detection,1.0,1.0,1.0,1.0,Verified Complete,5-point facial landmarks extracted
+Stage 2,S2-REQ-05,In-Memory Decrypted Buffer Processing,1.0,1.0,1.0,1.0,Verified Complete,Analyzes raw decrypted bytes in RAM
+Stage 2,S2-REQ-06,Independent Analysis Fallback,1.0,1.0,1.0,1.0,Verified Complete,C2PA failure does not disrupt face detection
+Stage 3,S3-REQ-01,Effort-AIGI Pretrained Model A,1.0,1.0,1.0,1.0,Verified Complete,Hardened with weights_only=True
+Stage 3,S3-REQ-02,MesoInception Facial Deepfake Model B,1.0,1.0,1.0,1.0,Verified Complete,Hardened with weights_only=True
+Stage 3,S3-REQ-03,RetinaFace Multi-Face Cropping Pipeline,1.0,1.0,1.0,1.0,Verified Complete,Per-face deepfake classification
+Stage 3,S3-REQ-04,Asynchronous Inference Queue,1.0,1.0,1.0,1.0,Verified Complete,InferenceQueue with UUID tracking
+Stage 3,S3-REQ-05,Isolated Worker Process Execution,1.0,1.0,1.0,1.0,Verified Complete,InferenceWorker isolated in subprocess
+Stage 3,S3-REQ-06,Job Polling and Lifecycle Endpoints,1.0,1.0,1.0,1.0,Verified Complete,Submit poll status cancel endpoints
+Stage 3,S3-REQ-07,Pretrained Checkpoint Licensing Audit,1.0,1.0,1.0,1.0,Verified Complete,CC BY-NC 4.0 documented with commercial swap plan
+Stage 4,S4-REQ-01,Indic Language and Script Detection,1.0,1.0,1.0,1.0,Verified Complete,Devanagari Kannada Latin detection
+Stage 4,S4-REQ-02,Text Normalization and Leet Deobfuscation,1.0,1.0,1.0,1.0,Verified Complete,Strips zero-width and collapses repeats
+Stage 4,S4-REQ-03,Rule-Based Indic Transliteration,1.0,1.0,1.0,1.0,Verified Complete,Phonetic matching for Hinglish and Kanglish
+Stage 4,S4-REQ-04,Multi-Tier Threat Classification,1.0,1.0,1.0,1.0,Verified Complete,Harassment extortion threats physical violence
+Stage 4,S4-REQ-05,Severity Assessment Matrix,1.0,1.0,1.0,1.0,Verified Complete,URGENT_REVIEW HIGH MEDIUM LOW mapping
+Stage 4,S4-REQ-06,MuRIL / IndicBERT Pretrained Integration,1.0,1.0,1.0,1.0,Verified Complete,Transformer pipeline with heuristic fallback
+Stage 4,S4-REQ-07,Dataset Benchmarking Evaluation,1.0,1.0,1.0,1.0,Verified Complete,Evaluated on 30+ multilingual test vectors
+Stage 4,S4-REQ-08,Truthful Unsupported Language Abstention,1.0,1.0,1.0,1.0,Verified Complete,Truthfully flags unhandled scripts as unverified
+Stage 4,S4-REQ-09,Human Review Feedback Endpoint,1.0,1.0,1.0,1.0,Verified Complete,Feedback endpoint logs user corrections
+Stage 5,S5-REQ-01,Forensic Correlation Graph Schema,1.0,1.0,1.0,1.0,Verified Complete,graph_nodes and graph_edges in SQLite
+Stage 5,S5-REQ-02,Graph Traversal and Neighbor Query APIs,1.0,1.0,1.0,1.0,Verified Complete,Nodes edges and subgraph retrieval APIs
+Stage 5,S5-REQ-03,Timeline Normalization Engine,1.0,1.0,1.0,1.0,Verified Complete,ISO-8601 UTC with precision indicators
+Stage 5,S5-REQ-04,Timeline Reconstruction and Audit Revisions,1.0,1.0,1.0,1.0,Verified Complete,Auditable revisions on timeline edits
+Stage 5,S5-REQ-05,Case Workspace and Chain of Custody,1.0,1.0,1.0,1.0,Verified Complete,Cases notes and custody verification
+Stage 5,S5-REQ-06,Tampering Localization Heatmap (TruFor/CatNet),1.0,0.75,0.85,0.85,Partially Complete,Heuristic fallback verified with honest reporting
+Stage 5,S5-REQ-07,Frontend Interactive Case Workspace,1.0,1.0,1.0,1.0,Verified Complete,CaseWorkspacePage visualizes graph and timeline
+Stage 6,S6-REQ-01,Global Emergency Drawer Interface,1.0,1.0,1.0,1.0,Verified Complete,Accessible on all authenticated views
+Stage 6,S6-REQ-02,Quick Exit Shortcut (Alt+Q) and Redirection,1.0,1.0,1.0,1.0,Verified Complete,Hardened to purge tokens from sessionStorage/localStorage
+Stage 6,S6-REQ-03,Client-Side Acoustic Deterrent Siren,1.0,1.0,1.0,1.0,Verified Complete,Web Audio 700Hz to 1200Hz frequency sweep
+Stage 6,S6-REQ-04,Realistic Incoming Call Simulator,1.0,1.0,1.0,1.0,Verified Complete,Web Audio 440Hz+480Hz dual tone caller modal
+Stage 6,S6-REQ-05,Direct Emergency Helpline Actions,1.0,1.0,1.0,1.0,Verified Complete,One-touch tel:112 and 1930 action links
+Stage 6,S6-REQ-06,Trusted Contacts CRUD and Data Isolation,1.0,1.0,1.0,1.0,Verified Complete,Multi-tenant isolation verified
+Stage 6,S6-REQ-07,Journey Safety Check-In Tracker,1.0,1.0,1.0,1.0,Verified Complete,Countdown tracker with honest notification notes
+Stage 7,S7-REQ-01,Hybrid Anti-Malware Upload Scanner,1.0,1.0,1.0,1.0,Verified Complete,Rejects EICAR disguised EXEs SVG scripts
+Stage 7,S7-REQ-02,Production Secret Enforcement and Auth Hardening,1.0,1.0,1.0,1.0,Verified Complete,Rejects weak SECRET_KEY; enforces JWT blacklist
+Stage 7,S7-REQ-03,Multi-Tenant Deny-By-Default Authorization,1.0,1.0,1.0,1.0,Verified Complete,Cross-user access denied with 403 Forbidden
+Stage 7,S7-REQ-04,Automated SQLite Online Hot Backup,1.0,1.0,1.0,1.0,Verified Complete,Consistent online backup with manifest hashing
+Stage 7,S7-REQ-05,Production Restore and Verification Utility,1.0,0.8,1.0,1.0,Verified Complete,Hardened candidate loop passes 100% in test suite
+Stage 7,S7-REQ-06,Multi-Stage Docker Containerization,1.0,1.0,1.0,1.0,Verified Complete,Multi-stage Python and Vite containers
+Stage 7,S7-REQ-07,Nginx Edge Reverse Proxy and Security Headers,1.0,1.0,1.0,1.0,Verified Complete,Configures CSP HSTS X-Frame and proxy buffering
+Stage 7,S7-REQ-08,CycloneDX v1.5 Software Bill of Materials,1.0,1.0,1.0,1.0,Verified Complete,72 components documented in sbom.json
+Stage 7,S7-REQ-09,Automated CI/CD GitHub Actions Pipeline,1.0,1.0,1.0,1.0,Verified Complete,ci.yml automates linting testing and builds

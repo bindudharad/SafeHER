@@ -1,0 +1,15 @@
+stage,requirement,status,score_pct,notes
+Stage 0,Project Foundation & Reproducible Dependencies,Verified complete,100,requirements.txt completed; .env.example added; Vitest & Pytest verified
+Stage 1,AES-256-GCM Envelope Encryption & Custody,Verified complete,100,18 tests passing in test_stage1_encryption.py
+Stage 1,Cloud KMS Provider (AWS/GCP),Blocked,0,Interface wired (SAFEHER_KMS_KEY_ARN); requires boto3 & cloud credentials
+Stage 2,C2PA Content Credentials Verification,Verified complete,100,reader.is_valid() fixed; verified with c2pa-org/public-testfiles
+Stage 2,RetinaFace Facial Localization,Verified complete,100,Verified via test_stage2_evidence_analysis.py (MIT)
+Stage 3,Effort-AIGI & DeepfakeBench Xception,Verified complete,100,Verified on CPU; CC BY-NC 4.0 blocks commercial SaaS without replacement
+Stage 4,Multilingual Abuse NLP (en/hi/kn/code-mixed),Verified complete,100,MuRIL + toxic-bert + deoffxlmr-mono-kannada + context taxonomy
+Stage 5,Evidence Graph & Normalized Timeline & Cases,Verified complete,100,Verified via test_stage5_forensics.py & test_e2e_complete_workflow.py
+Stage 5,Forensic Metadata (Magic-Byte/EXIF/pHash),Verified complete,100,metadata_service.py + API + EvidenceVaultPage UI verified
+Stage 5,Tampering Localization (IMDL),Blocked,0,trufor.pth.tar (~400MB) & IMDLBenCo absent; honestly reports unavailable
+Stage 6,Survivor Safety Controls (Local),Verified complete,100,Quick Exit, Emergency Drawer, Fake Call (Simulated), Siren, Check-In
+Stage 6,External SMS Alert Delivery,Blocked,0,Requires Twilio/SNS credentials and background worker
+Stage 7,Auth / Rate Limit / SAST / CSP / CI SBOM,Verified complete,100,flake8 0; bandit High 0; CSP hardened; Trivy/Syft/Scorecard CI
+Stage 7,External ClamAV Daemon & TLS Deployment,Blocked,0,Configured in docker-compose.prod.yml; requires container/cloud runtime

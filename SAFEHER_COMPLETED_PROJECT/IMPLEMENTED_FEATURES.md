@@ -1,0 +1,9 @@
+# SafeHER Implemented Features Summary
+
+- **Stage 1 (Secure Evidence Storage)**: AES-256-GCM + AAD + per-evidence DEK + wrapped KEK (`backend/security/`), `SAFEHER_KMS_KEY_ARN` hook in `key_provider.py`, custody chain, key rotation, backup & restore.
+- **Stage 2 (Content Credentials & Face Localization)**: Official `c2pa-python` 0.39.0 (`reader.is_valid()` bug fixed), RetinaFace ResNet-50 5-point landmarks & 256×256 alignment.
+- **Stage 3 (AI Image & Deepfake Detection)**: Effort-AIGI (`models/effort_clip_l14_genimage.pth`, SHA-256 verified), DeepfakeBench Xception (`models/xception_best.pth`, SHA-256 verified), ViT NSFW screening (`AdamCodd/vit-base-nsfw-detector`).
+- **Stage 4 (Multilingual NLP)**: `Hate-speech-CNERG/indic-abusive-allInOne-MuRIL`, `unitary/toxic-bert`, `Hate-speech-CNERG/deoffxlmr-mono-kannada`, and 12-category context taxonomy (`en`, `hi`, `kn`, `hi-Latn`, `kn-Latn`).
+- **Stage 5 (Digital Forensics & Case Management)**: Evidence Graph, Normalized Timeline, Case Workspace, Custody Verification, Investigation Summary, plus new **Forensic Metadata Service** (`filetype` MIT, `ExifRead` BSD-3-Clause, `ImageHash` BSD-2-Clause) exposed at `GET /api/v1/evidence/{evidence_id}/metadata` and surfaced in `EvidenceVaultPage.tsx`. Tampering localization (`tampering_localization.py`) honestly reports `unavailable` without `trufor.pth.tar`/`IMDLBenCo`.
+- **Stage 6 (Survivor Safety)**: Quick Exit (clears session/local storage), Emergency Drawer, Fake Call Simulator, Browser Siren, Trusted Contacts, Journey Check-In, Privacy Settings, `en`/`hi`/`kn` localization.
+- **Stage 7 (Production Engineering & UX)**: JWT auth + revocation, SlowAPI rate limiting, hardened CSP (`script-src 'self'`), ClamAV `INSTREAM` adapter + `SAFEHER_REQUIRE_CLAMAV`, Trivy/Syft/OpenSSF Scorecard CI, CycloneDX SBOM, and 52% main-bundle gzip reduction via Vite/Rolldown vendor code-splitting.

@@ -1,0 +1,22 @@
+Component,Ecosystem_or_Type,License,Status_in_Repo,Commercial_Clearance,Notes_and_Obligations
+c2pa-python / c2pa-rs,Python (Runtime),Apache-2.0 OR MIT,Retained,Cleared,Attributed in THIRD_PARTY_NOTICES.md
+retina-face + retinaface.pth,Python + Weights,MIT,Retained,Cleared,Attributed in THIRD_PARTY_NOTICES.md & MODEL_PROVENANCE.md
+cryptography (PyCA),Python (Runtime),Apache-2.0 / BSD-3-Clause,Retained,Cleared,Used in backend/security/crypto.py
+PyTorch / TorchVision,Python (Runtime),BSD-3-Clause,Retained,Cleared,Deep learning runtime
+OpenCV (opencv-python-headless),Python (Runtime),Apache-2.0,Retained,Cleared,Image preprocessing
+ExifRead,Python (Runtime),BSD-3-Clause,Retained,Cleared,EXIF metadata extraction
+filetype,Python (Runtime),MIT,Retained,Cleared,Magic-byte verification
+ImageHash,Python (Runtime),BSD-2-Clause,Retained,Cleared,Perceptual hashing
+FastAPI / Starlette / Pydantic / Uvicorn,Python (Runtime),MIT / BSD-3-Clause,Retained,Cleared,API & validation stack
+unitary/toxic-bert,HuggingFace Model,Apache-2.0,Retained (HF Hub),Cleared,English toxicity screening
+AdamCodd/vit-base-nsfw-detector,HuggingFace Model,Apache-2.0,Retained (HF Hub),Cleared,NSFW screening
+indic-abusive-allInOne-MuRIL,HuggingFace Model,AFL-3.0 / Research,Retained (HF Hub),Academic/Research,Attributed in MODEL_PROVENANCE.md
+deoffxlmr-mono-kannada,HuggingFace Model,Apache-2.0 / Research,Retained (HF Hub),Cleared/Research,Attributed in MODEL_PROVENANCE.md
+Effort-AIGI (effort_clip_l14_genimage.pth),Local Checkpoint (gitignored),CC BY-NC 4.0,Retained locally (gitignored),Non-Commercial Only,Disable via SAFEHER_ENABLE_NONCOMMERCIAL_RESEARCH_MODELS=false for commercial use
+DeepfakeBench Xception (xception_best.pth),Local Checkpoint (gitignored),CC BY-NC 4.0,Retained locally (gitignored),Non-Commercial Only,Disable via SAFEHER_ENABLE_NONCOMMERCIAL_RESEARCH_MODELS=false for commercial use
+Guardify (estimator.joblib),Research Baseline,NOASSERTION (Unlicensed),Excluded from production,Not Cleared,Excluded in model_registry.py; stubbed only for exclusion verification
+iris-web,Research Reference,LGPL-3.0,Not Integrated,Excluded,Never copied or linked into SafeHER
+CipherVault / DEMS / Timesketch / ForensicHub,Architectural References,MIT / MIT / Apache-2.0 / CC BY 4.0,Clean-room attribution only,Cleared,No external codebases bundled; attributed in THIRD_PARTY_NOTICES.md
+React / Vite / Three.js / Recharts / jsPDF / Lenis / vgpu / Lucide,Frontend (Runtime),MIT / ISC,Retained,Cleared,Attributed in THIRD_PARTY_NOTICES.md
+GSAP,Frontend (Runtime),GSAP Standard No-Charge License,Retained,Cleared (check commercial club if applicable),Attributed in THIRD_PARTY_NOTICES.md
+SAFEHER_MULTILINGUAL_DATASET,Synthetic Eval Dataset,CC0-1.0,Retained,Cleared,Clean-room synthetic benchmark; zero PII

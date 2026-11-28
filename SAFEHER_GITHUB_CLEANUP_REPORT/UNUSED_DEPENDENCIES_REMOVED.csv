@@ -1,0 +1,7 @@
+Ecosystem,Package,Previous_Spec,Action,Reason
+Python,torchaudio,==2.11.0,Removed from backend/requirements.txt,Not imported or used anywhere in SafeHER backend or tests
+Python,PyJWT,>=2.10.0,Removed from backend/requirements.txt,auth.py implements HS256 JWT using Python stdlib (hmac/hashlib/base64/json)
+Python,scikit-learn,>=1.7.0,Removed from backend/requirements.txt,Only referenced by excluded Guardify baseline; zero runtime imports
+Python,joblib,>=1.4.2,Removed from backend/requirements.txt,Only referenced by excluded Guardify baseline; zero runtime imports
+Python,requirements.txt encoding,UTF-16 BOM,Converted to UTF-8 (no BOM),Ensures pip install -r backend/requirements.txt succeeds on Linux/Docker/CI
+Frontend,@types/three,dependencies (^0.187.0),Moved to devDependencies,TypeScript type definitions are build/dev-time only

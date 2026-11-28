@@ -1,0 +1,17 @@
+# Audit of the 11 Existing Research Repositories (`C:\Projects\SafeHER\SafeHER-Research`)
+
+All 11 repositories were inspected on disk (shallow 1-commit clones, 0 Git LFS files).
+
+| # | Repository | Remote URL | Commit | Last Commit | Submodules | Root License | Maint. / Tests | SafeHER Comparison & Learnings |
+|---|---|---|---|---|---|---|---|---|
+| 1 | `NIRBHAYA` | `https://github.com/Haima18/NIRBHAYA.git` | `4516f0a` | 2026-10-25 | No | NOASSERTION (none) | 10 test files | Explicit capability honesty (`KNOWN_LIMITATIONS.md`), journey waypoints, check-in timer, fake call. SafeHER already implements Stage 6 survivor safety with stronger AES-256-GCM storage. |
+| 2 | `DEMS-DIGITAL_EVIDENCE_MANAGEMENT_SYSTEM` | `https://github.com/AchyutONLY/DEMS-DIGITAL_EVIDENCE_MANAGEMENT_SYSTEM.git` | `d25f142` | 2026-04-21 | No | MIT (`LICENCE`) | 0 test files | Clean FastAPI router separation (`custody`, `audit`). SafeHER already implements case/custody/audit with encrypted storage (DEMS stores plaintext). |
+| 3 | `CipherVault` | `https://github.com/aaysha000/CipherVault.git` | `da711c3` | 2026-07-21 | No | MIT | 8 test files | AES-GCM + RSA-OAEP/PSS architecture already adapted in `backend/security/crypto.py`. Future reference: X.509/CRL & MinIO backend. |
+| 4 | `ForensicHub` | `https://github.com/scu-zjz/ForensicHub.git` | `b644fa8` | 2026-11-22 | No | CC BY 4.0 | 3 test files | Unified IMDL/AIGC/Deepfake/Document registry & `IMDLBenCo` wrapper. Referenced in `backend/ai/tampering_localization.py`. |
+| 5 | `DeepfakeBench` | `https://github.com/SCLBD/DeepfakeBench.git` | `f188b1c` | 2025-08-20 | No | CC BY-NC 4.0 | 1 eval script | 38 detector modules; Xception architecture integrated in `backend/ai/models/model_b.py` (`models/xception_best.pth`). Non-commercial license. |
+| 6 | `Guardify` | `https://github.com/HASHv19/Guardify.git` | `1d01c48` | 2026-05-07 | No | NOASSERTION (none) | 7 test files | Audited and **excluded** from production (`EXCLUDED_ARTIFACTS` in `model_registry.py`) due to missing license and 0.1667 macro-F1 on Kannada/Hindi. |
+| 7 | `retinaface` | `https://github.com/serengil/retinaface.git` | `1984ad3` | 2026-10-09 | No | MIT (`v0.0.19`) | 5 test files | Already integrated (`retina-face==0.0.19`) in `backend/ai/face_detection.py` for 5-point landmarks and 256×256 aligned crops. |
+| 8 | `c2pa-python` | `https://github.com/contentauth/c2pa-python.git` | `26cad53` | 2026-11-18 | No | Apache-2.0 / MIT | 3 test files + perf | Already integrated (`c2pa-python==0.39.0`) in `backend/ai/c2pa_service.py`. Fixed `reader.is_valid()` method call bug discovered during `public-testfiles` testing. |
+| 9 | `iris-web` | `https://github.com/dfir-iris/iris-web.git` | `37c5521` | 2026-09-23 | **Yes** (uninitialized) | LGPL-3.0 / GPL-3.0 | 0 in superproject | **Excluded** due to LGPL/GPL copyleft and uninitialized submodules; SafeHER already has `CaseWorkspacePage` & `case_service.py`. |
+| 10 | `timesketch` | `https://github.com/google/timesketch.git` | `857504e` | 2026-11-26 | No | Apache-2.0 | 123 test files | Clean-room inspiration for `backend/forensics/timeline_service.py` & `graph_service.py`. Future pattern: DFIQ analyzers and narrative stories. |
+| 11 | `Effort-AIGI-Detection` | `https://github.com/YZY-stack/Effort-AIGI-Detection.git` | `96f5dea` | 2025-07-14 | No | NOASSERTION (README: CC BY-NC 4.0) | 1 eval script | CLIP ViT-L/14 + Orthogonal SVD integrated in `backend/ai/models/model_a.py` (`models/effort_clip_l14_genimage.pth`). Non-commercial license. |

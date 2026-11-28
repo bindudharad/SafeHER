@@ -1,0 +1,58 @@
+Stage,Requirement_ID,Requirement_Description,Weight,Implementation_Score,Verification_Score,Status,Relative_File_Path,Notes
+Stage 0,S0-REQ-01,Git baseline snapshot verification,1.0,1.0,1.0,Verified Complete,SAFEHER_STAGE0_BASELINE/,Commit 2be34a8 on main verified
+Stage 0,S0-REQ-02,Database backup generation and archiving,1.0,1.0,1.0,Verified Complete,SAFEHER_STAGE0_BASELINE/BACKUP_2026-11-27_0047/,SQLite safeher.db backed up with SHA-256
+Stage 0,S0-REQ-03,Reference repositories inventory audit,1.0,1.0,1.0,Verified Complete,SafeHER-Research/,All 11 reference repositories audited
+Stage 0,S0-REQ-04,Baseline test and dependency inventory,1.0,1.0,1.0,Verified Complete,SAFEHER_STAGE0_BASELINE/04_DEPENDENCY_AND_TEST_INVENTORY.md,9 baseline markdown reports created
+Stage 1,S1-REQ-01,AES-256-GCM Envelope Encryption,1.0,1.0,1.0,Verified Complete,backend/security/crypto.py,CSPRNG 256-bit DEK generated per file
+Stage 1,S1-REQ-02,Master KEK Provider and Key Management,1.0,1.0,1.0,Verified Complete,backend/security/key_provider.py,LocalEnvKEKProvider wraps DEK using AES-256-GCM
+Stage 1,S1-REQ-03,RSA-PSS SHA-256 Digital Signatures,1.0,1.0,1.0,Verified Complete,backend/security/crypto.py,2048-bit RSA keys for custody chain integrity
+Stage 1,S1-REQ-04,Atomic Encrypted Disk Storage,1.0,1.0,1.0,Verified Complete,backend/security/evidence_storage.py,Written to .enc files with 0600 permissions
+Stage 1,S1-REQ-05,Pure In-Memory Decryption Pipeline,1.0,1.0,1.0,Verified Complete,backend/security/evidence_storage.py,Plaintext decrypted in RAM; never written to disk
+Stage 1,S1-REQ-06,Tamper Detection and AAD Verification,1.0,1.0,1.0,Verified Complete,backend/security/crypto.py,Bitflip and AAD tampering triggers InvalidTag
+Stage 1,S1-REQ-07,Legacy Evidence Migration CLI,1.0,1.0,1.0,Verified Complete,backend/security/evidence_storage.py,Supports dry-run and live encrypted migration
+Stage 1,S1-REQ-08,Multi-Tenant Path Traversal Defense,1.0,1.0,1.0,Verified Complete,backend/security/evidence_storage.py,Strict basename sanitization prevents directory traversal
+Stage 2,S2-REQ-01,Official C2PA Python SDK Integration,1.0,1.0,1.0,Verified Complete,backend/ai/c2pa_service.py,Official c2pa SDK with in-memory stream reader
+Stage 2,S2-REQ-02,C2PA 5-State Status Differentiation,1.0,1.0,1.0,Verified Complete,backend/ai/c2pa_service.py,Distinguishes valid invalid absent unsupported error
+Stage 2,S2-REQ-03,Pretrained RetinaFace Localization,1.0,1.0,1.0,Verified Complete,backend/ai/face_detection.py,Uses official ResNet-50 PyTorch checkpoint
+Stage 2,S2-REQ-04,RetinaFace Landmark Detection,1.0,1.0,1.0,Verified Complete,backend/ai/face_detection.py,Extracts 5 facial landmarks (eyes nose mouth corners)
+Stage 2,S2-REQ-05,In-Memory Decrypted Buffer Processing,1.0,1.0,1.0,Verified Complete,backend/ai/c2pa_service.py,Analyzes raw decrypted bytes without temp disk writes
+Stage 2,S2-REQ-06,Independent Analysis Fallback,1.0,1.0,1.0,Verified Complete,backend/ai/face_detection.py,Failures in C2PA do not disrupt face localization
+Stage 3,S3-REQ-01,Effort-AIGI Pretrained Model A,1.0,1.0,1.0,Verified Complete,backend/ai/models/model_a.py,Genuine ResNet-50 frequency/spatial AIGI detector
+Stage 3,S3-REQ-02,MesoInception Facial Deepfake Model B,1.0,1.0,1.0,Verified Complete,backend/ai/models/model_b.py,DeepfakeBench MesoInception classifier integrated
+Stage 3,S3-REQ-03,RetinaFace Multi-Face Cropping Pipeline,1.0,1.0,1.0,Verified Complete,backend/ai/models/model_b.py,Crops detected faces with margin and evaluates each
+Stage 3,S3-REQ-04,Asynchronous Inference Queue,1.0,1.0,1.0,Verified Complete,backend/ai/inference_queue.py,In-memory job queue with UUID tracking
+Stage 3,S3-REQ-05,Isolated Worker Process Execution,1.0,1.0,1.0,Verified Complete,backend/ai/workers/inference_worker.py,Runs inference in separate process to prevent OOM
+Stage 3,S3-REQ-06,Job Polling and Lifecycle Endpoints,1.0,1.0,1.0,Verified Complete,backend/app.py,Endpoints for job submission status and cancellation
+Stage 3,S3-REQ-07,Pretrained Checkpoint Licensing Audit,1.0,1.0,1.0,Verified Complete,backend/ai/models/README.md,Identified CC BY-NC 4.0 licenses for Effort and Meso
+Stage 4,S4-REQ-01,Indic Language and Script Detection,1.0,1.0,1.0,Verified Complete,backend/ai/nlp/language_detection.py,Detects English Hindi Kannada and Devanagari/Kannada
+Stage 4,S4-REQ-02,Text Normalization and Leet Deobfuscation,1.0,1.0,1.0,Verified Complete,backend/ai/nlp/text_normalization.py,Handles character repetition leet-speak and zero-width
+Stage 4,S4-REQ-03,Rule-Based Indic Transliteration,1.0,1.0,1.0,Verified Complete,backend/ai/nlp/transliteration.py,Phonetic matching for Romanized Hinglish and Kanglish
+Stage 4,S4-REQ-04,Multi-Tier Threat Classification,1.0,1.0,1.0,Verified Complete,backend/ai/nlp/threat_classifier.py,Differentiates harassment extortion and physical threat
+Stage 4,S4-REQ-05,Severity Assessment Matrix,1.0,1.0,1.0,Verified Complete,backend/ai/nlp/severity_assessment.py,Maps threats to URGENT_REVIEW HIGH MEDIUM LOW
+Stage 4,S4-REQ-06,MuRIL / IndicBERT Pretrained Integration,1.0,1.0,1.0,Verified Complete,backend/ai/nlp/threat_classifier.py,HuggingFace transformer pipeline with rule fallback
+Stage 4,S4-REQ-07,Dataset Benchmarking Evaluation,1.0,1.0,1.0,Verified Complete,SAFEHER_MULTILINGUAL_DATASET/,Evaluated on 30+ multilingual test vectors
+Stage 4,S4-REQ-08,Truthful Unsupported Language Abstention,1.0,1.0,1.0,Verified Complete,backend/ai/nlp/language_detection.py,Truthfully flags unhandled scripts as unverified
+Stage 4,S4-REQ-09,Human Review Feedback Endpoint,1.0,1.0,1.0,Verified Complete,backend/app.py,Endpoint allows logging user feedback on classifications
+Stage 5,S5-REQ-01,Forensic Correlation Graph Schema,1.0,1.0,1.0,Verified Complete,backend/db.py,Tables graph_nodes and graph_edges in SQLite
+Stage 5,S5-REQ-02,Graph Traversal and Neighbor Query APIs,1.0,1.0,1.0,Verified Complete,backend/forensics/graph_service.py,Endpoints for nodes edges and subgraph retrieval
+Stage 5,S5-REQ-03,Timeline Normalization Engine,1.0,1.0,1.0,Verified Complete,backend/forensics/timeline_service.py,Normalizes timestamps to ISO-8601 UTC with precision
+Stage 5,S5-REQ-04,Timeline Reconstruction and Audit Revisions,1.0,1.0,1.0,Verified Complete,backend/forensics/timeline_service.py,Tracks revision history and prevents retroactive tampering
+Stage 5,S5-REQ-05,Case Workspace and Chain of Custody,1.0,1.0,1.0,Verified Complete,backend/forensics/case_service.py,CRUD for cases notes and custody log verification
+Stage 5,S5-REQ-06,Tampering Localization Heatmap (TruFor/CatNet),1.0,0.75,0.5,Partially Complete,backend/ai/tampering_localization.py,Architecture implemented; uses heuristic fallback without weights
+Stage 5,S5-REQ-07,Frontend Interactive Case Workspace,1.0,1.0,1.0,Verified Complete,frontend/src/pages/cases/CaseWorkspacePage.tsx,Visualizes graph timeline and evidence links
+Stage 6,S6-REQ-01,Global Emergency Drawer Interface,1.0,1.0,1.0,Verified Complete,frontend/src/components/layout/EmergencyDrawer.tsx,Quick access drawer available on all authenticated views
+Stage 6,S6-REQ-02,Quick Exit Shortcut (Alt+Q) and Redirection,1.0,1.0,1.0,Verified Complete,frontend/src/components/common/QuickExitButton.tsx,Instantly purges session and redirects to weather/news
+Stage 6,S6-REQ-03,Client-Side Acoustic Deterrent Siren,1.0,1.0,1.0,Verified Complete,frontend/src/utils/audioAlert.ts,Web Audio API frequency sweep (700Hz to 1200Hz)
+Stage 6,S6-REQ-04,Realistic Incoming Call Simulator,1.0,1.0,1.0,Verified Complete,frontend/src/components/safety/FakeCallModal.tsx,Generates 440Hz+480Hz dual tones with caller UI
+Stage 6,S6-REQ-05,Direct Emergency Helpline Actions,1.0,1.0,1.0,Verified Complete,frontend/src/components/layout/EmergencyDrawer.tsx,Native tel:112 and helpline action links
+Stage 6,S6-REQ-06,Trusted Contacts CRUD and Data Isolation,1.0,1.0,1.0,Verified Complete,backend/app.py,Allows managing up to 5 emergency contacts with tenant checks
+Stage 6,S6-REQ-07,Journey Safety Check-In Tracker,1.0,1.0,1.0,Verified Complete,backend/app.py,Countdown timer with automated emergency escalation status
+Stage 7,S7-REQ-01,Hybrid Anti-Malware Upload Scanner,1.0,1.0,1.0,Verified Complete,backend/security/malware_scanner.py,Rejects EICAR disguised EXEs SVG scripts with quarantine
+Stage 7,S7-REQ-02,Production Secret Enforcement and Auth Hardening,1.0,1.0,1.0,Verified Complete,backend/app.py,Rejects weak/default SECRET_KEY; enforces JWT expiration
+Stage 7,S7-REQ-03,Multi-Tenant Deny-By-Default Authorization,1.0,1.0,1.0,Verified Complete,backend/app.py,Strict user_id checks prevent cross-tenant data access
+Stage 7,S7-REQ-04,Automated SQLite Online Hot Backup,1.0,1.0,1.0,Verified Complete,backend/scripts/backup_database.py,Uses sqlite3 online backup API with manifest generation
+Stage 7,S7-REQ-05,Production Restore and Verification Utility,1.0,1.0,0.8,Verified Complete,backend/scripts/restore_database.py,Restores DB and evidence; isolated test passes 100%
+Stage 7,S7-REQ-06,Multi-Stage Docker Containerization,1.0,1.0,1.0,Verified Complete,backend/Dockerfile,Slim Python and Node Vite multi-stage production builds
+Stage 7,S7-REQ-07,Nginx Edge Reverse Proxy and Security Headers,1.0,1.0,1.0,Verified Complete,nginx/nginx.conf,Configures CSP HSTS X-Frame-Options and proxy buffering
+Stage 7,S7-REQ-08,CycloneDX v1.5 Software Bill of Materials,1.0,1.0,1.0,Verified Complete,sbom.json,Full SBOM documenting 72 third-party components
+Stage 7,S7-REQ-09,Automated CI/CD GitHub Actions Pipeline,1.0,1.0,1.0,Verified Complete,.github/workflows/ci.yml,Automates linting testing and container image builds

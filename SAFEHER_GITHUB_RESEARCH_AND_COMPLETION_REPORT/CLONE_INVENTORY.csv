@@ -1,0 +1,5 @@
+name,url,clone_location,commit,license,purpose,selection_reason,status
+public-testfiles,https://github.com/c2pa-org/public-testfiles.git,C:\Projects\SafeHER\SafeHER-Research\additional-repositories\public-testfiles,22beccc,CC BY-SA 4.0,C2PA manifest verification testing,Genuine valid & negative C2PA fixtures,Cloned & Tested
+imagehash,https://github.com/JohannesBuchner/imagehash.git,C:\Projects\SafeHER\SafeHER-Research\additional-repositories\imagehash,c1be9f4,BSD-2-Clause,Perceptual image hashing,Near-duplicate evidence correlation,Cloned & Integrated (PyPI ImageHash 4.3.2)
+exif-py,https://github.com/ianare/exif-py.git,C:\Projects\SafeHER\SafeHER-Research\additional-repositories\exif-py,a69bf74,BSD-3-Clause,EXIF metadata extraction,Forensic camera/timestamp/GPS inspection,Cloned & Integrated (PyPI ExifRead 3.5.1)
+filetype.py,https://github.com/h2non/filetype.py.git,C:\Projects\SafeHER\SafeHER-Research\additional-repositories\filetype.py,3eae5ce,MIT,Magic-byte file verification,Detect spoofed extensions/MIME types,Cloned & Integrated (PyPI filetype 1.2.0)

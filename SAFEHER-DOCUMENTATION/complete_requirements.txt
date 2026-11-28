@@ -1,0 +1,888 @@
+--- Page 1 ---
+For SafeHER, we need to identify every requirement before starting development. This
+includes more than software and AI models. We need hardware, software, datasets, APIs,
+security, database, cloud infrastructure, testing resources and deployment requirements.
+I'll divide this into a complete requirements specification that your three-member team can
+use as a development checklist.
+SafeHER – Complete Project Requirements
+SafeHER
+AI-Powered Digital Abuse Intelligence & Evidence Response Platform
+Requirements specification · Initial India deployment · Global expansion architecture
+10
+Core components
+3
+Development team members
+3
+Initial languages
+4
+Major product centers
+1. Hardware requirements
+These are recommended development specifications, not mandatory minimums.
+A
+RMARK WA
+ATERMARK WATERMA
+WATERMARK WATERMARK W
+RK WATERMARK WATERMARK WATERM
+RMARK WATERMARK WATERMARK WATERMARK W
+TERMARK WATERMARK WATERMARK WATERMARK WATERM
+WATERMARK WATERMARK WATERMARK WATERMARK WAT
+RK WATERMARK WATERMARK WATERMARK WATERMARK W
+MARK WATERMARK WATERMARK WATERMARK WATERMAR
+ERMARK WATERMARK WATERMARK WATERMARK WATERM
+WATERMARK WATERMARK WATERMARK WATERMARK WATE
+K WATERMARK WATERMARK WATERMARK WATERMARK W
+--- Page 2 ---
+Hardware Recommended specification
+Development laptop Intel i5 / Ryzen 5 or better
+RAM 16 GB recommended; 8 GB workable for backend/UI development
+Storage 30–50 GB free space
+Processor 4+ cores
+GPU NVIDIA GPU with 6–8 GB VRAM helpful for local AI inference
+Internet Stable broadband
+Smartphone Android phone for responsive testing
+Testing device Laptop and mobile browser
+Important: You do not need an expensive GPU if we use cloud inference or appropriately sized
+pretrained models. Video analysis and larger models will need additional computing
+resources.
+2. Software requirements
+Development environment
+Software Purpose Priority
+Python 3.11 or compatible
+version Backend and AI Required
+Node.js LTS Frontend development Required
+npm Package management Required
+Git Version control Required
+GitHub Team collaboration Required
+VS Code or another IDE Development Required
+Postman API testing Recommended
+A
+RMARK WA
+ATERMARK WATERMA
+WATERMARK WATERMARK W
+RK WATERMARK WATERMARK WATERM
+RMARK WATERMARK WATERMARK WATERMARK W
+TERMARK WATERMARK WATERMARK WATERMARK WATERM
+WATERMARK WATERMARK WATERMARK WATERMARK WAT
+RK WATERMARK WATERMARK WATERMARK WATERMARK W
+MARK WATERMARK WATERMARK WATERMARK WATERMAR
+ERMARK WATERMARK WATERMARK WATERMARK WATERM
+WATERMARK WATERMARK WATERMARK WATERMARK WATE
+K WATERMARK WATERMARK WATERMARK WATERMARK W
+--- Page 3 ---
+Software Purpose Priority
+Docker Deployment and environment
+consistency Recommended
+Android/mobile browser Responsive testing Recommended
+Frontend technologies
+React
+TypeScript
+Tailwind CSS
+React Router
+Axios or Fetch API
+Recharts
+React Hook Form
+Zod for form validation
+Backend technologies
+Python
+FastAPI
+Uvicorn
+Pydantic
+SQLAlchemy
+Alembic
+Python hashlib
+Pillow
+OpenCV
+ReportLab
+Pytest
+AI/ML technologies
+PyTorch
+Hugging Face Transformers
+Scikit-learn
+OpenCV
+ImageHash
+A suitable multilingual LLM
+A suitable deepfake detection model
+A
+RMARK WA
+ATERMARK WATERMA
+WATERMARK WATERMARK W
+RK WATERMARK WATERMARK WATERM
+RMARK WATERMARK WATERMARK WATERMARK W
+TERMARK WATERMARK WATERMARK WATERMARK WATERM
+WATERMARK WATERMARK WATERMARK WATERMARK WAT
+RK WATERMARK WATERMARK WATERMARK WATERMARK W
+MARK WATERMARK WATERMARK WATERMARK WATERMAR
+ERMARK WATERMARK WATERMARK WATERMARK WATERM
+WATERMARK WATERMARK WATERMARK WATERMARK WATE
+K WATERMARK WATERMARK WATERMARK WATERMARK W
+--- Page 4 ---
+These are candidate technologies. We will select exact versions and models after auditing
+your ZIP file.
+3. Requirements for all 10 core components
+This is the most important section. These are the actual capabilities we need to implement.
+Functional requirements checklist
+Expand each module to see the implementation requirements.
+01. Smart Deepfake Scanner
+Critical
+Image upload and video upload
+File format and size validation
+AI-generated image detection
+Face manipulation analysis
+Video frame extraction and analysis
+Model confidence and manipulation indicators
+Analysis report with limitations
+Save analysis to an incident case
+02. Digital Evidence Vault
+Critical
+Secure image, video, screenshot and document storage
+URL and incident metadata storage
+SHA-256 fingerprint generation
+Original file preservation
+Upload timestamp and evidence ID
+Integrity verification
+A
+RMARK WA
+ATERMARK WATERMA
+WATERMARK WATERMARK W
+RK WATERMARK WATERMARK WATERM
+RMARK WATERMARK WATERMARK WATERMARK W
+TERMARK WATERMARK WATERMARK WATERMARK WATERM
+WATERMARK WATERMARK WATERMARK WATERMARK WAT
+RK WATERMARK WATERMARK WATERMARK WATERMARK W
+MARK WATERMARK WATERMARK WATERMARK WATERMAR
+ERMARK WATERMARK WATERMARK WATERMARK WATERM
+WATERMARK WATERMARK WATERMARK WATERMARK WATE
+K WATERMARK WATERMARK WATERMARK WATERMARK W
+--- Page 5 ---
+Evidence activity history
+Secure download and deletion
+03. AI Threat Assessment
+Critical
+Threatening message analysis
+Blackmail and extortion indicators
+Public availability and circulation information
+Incident urgency classification
+Explainable assessment
+Recommended next actions
+Immediate-danger guidance
+04. AI Complaint Generator
+Critical
+Incident detail collection
+Evidence-linked complaint generation
+Chronological incident timeline
+Missing-information detection
+Editable complaint
+English, Kannada and Hindi drafting
+PDF export
+User review and approval
+05. Multi-Platform Reporting Assistant
+High
+Instagram reporting guidance
+Facebook reporting guidance
+A
+RMARK WA
+ATERMARK WATERMA
+WATERMARK WATERMARK W
+RK WATERMARK WATERMARK WATERM
+RMARK WATERMARK WATERMARK WATERMARK W
+TERMARK WATERMARK WATERMARK WATERMARK WATERM
+WATERMARK WATERMARK WATERMARK WATERMARK WAT
+RK WATERMARK WATERMARK WATERMARK WATERMARK W
+MARK WATERMARK WATERMARK WATERMARK WATERMAR
+ERMARK WATERMARK WATERMARK WATERMARK WATERM
+WATERMARK WATERMARK WATERMARK WATERMARK WATE
+K WATERMARK WATERMARK WATERMARK WATERMARK W
+--- Page 6 ---
+YouTube reporting guidance
+WhatsApp reporting guidance
+Indian cybercrime reporting guidance
+Country-specific official reporting directory
+Verified official links
+Submission reference recording
+06. Case Tracking System
+High
+Unique case ID
+Incident status management
+Evidence and complaint association
+Submission reference storage
+Case timeline
+Follow-up reminders
+User-entered status updates
+Case history
+07. Re-upload and Duplicate Detection
+High
+Exact duplicate detection using SHA-256
+Perceptual image hashing
+Visually similar image identification
+Video frame similarity (advanced)
+Similarity report
+Related evidence references
+User confirmation of potential matches
+A
+RMARK WA
+ATERMARK WATERMA
+WATERMARK WATERMARK W
+RK WATERMARK WATERMARK WATERM
+RMARK WATERMARK WATERMARK WATERMARK W
+TERMARK WATERMARK WATERMARK WATERMARK WATERM
+WATERMARK WATERMARK WATERMARK WATERMARK WAT
+RK WATERMARK WATERMARK WATERMARK WATERMARK W
+MARK WATERMARK WATERMARK WATERMARK WATERMAR
+ERMARK WATERMARK WATERMARK WATERMARK WATERM
+WATERMARK WATERMARK WATERMARK WATERMARK WATE
+K WATERMARK WATERMARK WATERMARK WATERMARK W
+--- Page 7 ---
+08. Multilingual Victim Support Assistant
+High
+English support
+Kannada support
+Hindi support
+Incident explanation
+Reporting guidance translation
+Complaint translation
+Simple-language explanations
+Context-preserving translation
+09. Privacy and Consent Protection
+Critical
+User authentication
+Role-based access control
+Encryption in transit and at rest
+Consent before sensitive processing
+Private evidence storage
+Access audit logs
+Retention policies
+Secure deletion
+Session management
+10. Case Insights and Response Dashboard
+High
+Total cases
+Active and resolved cases
+A
+RMARK WA
+ATERMARK WATERMA
+WATERMARK WATERMARK W
+RK WATERMARK WATERMARK WATERM
+RMARK WATERMARK WATERMARK WATERMARK W
+TERMARK WATERMARK WATERMARK WATERMARK WATERM
+WATERMARK WATERMARK WATERMARK WATERMARK WAT
+RK WATERMARK WATERMARK WATERMARK WATERMARK W
+MARK WATERMARK WATERMARK WATERMARK WATERMAR
+ERMARK WATERMARK WATERMARK WATERMARK WATERM
+WATERMARK WATERMARK WATERMARK WATERMARK WATE
+K WATERMARK WATERMARK WATERMARK WATERMARK W
+--- Page 8 ---
+Evidence count
+Analysis report count
+Complaint status
+Pending follow-ups
+Evidence completeness
+Case timeline and charts
+4. AI model requirements
+We should not use one AI model for everything. Different tasks need different models.
+AI capability Required model type Suggested direction
+Deepfake image
+detection
+Image classification /
+forensic model
+Evaluate pretrained deepfake
+detectors
+Face manipulation
+analysis Face manipulation detectionFaceForensics++ research
+models
+Video analysis Frame-level and temporal
+models OpenCV + suitable video model
+Toxicity detection NLP classifier Toxic-BERT or evaluated
+alternative
+Threat detection Text classification Multilingual threat classifier
+Blackmail detectionNLP + rules Dedicated classification and
+rules
+Complaint generation LLM Gemini or another suitable LLM
+Translation Multilingual model IndicTrans2 or suitable
+alternative
+Duplicate detectionPerceptual hashing pHash, dHash
+Media provenance Standards-based verification C2PA verification tools
+A
+RMARK WA
+ATERMARK WATERMA
+WATERMARK WATERMARK W
+RK WATERMARK WATERMARK WATERM
+RMARK WATERMARK WATERMARK WATERMARK W
+TERMARK WATERMARK WATERMARK WATERMARK WATERM
+WATERMARK WATERMARK WATERMARK WATERMARK WAT
+RK WATERMARK WATERMARK WATERMARK WATERMARK W
+MARK WATERMARK WATERMARK WATERMARK WATERMAR
+ERMARK WATERMARK WATERMARK WATERMARK WATERM
+WATERMARK WATERMARK WATERMARK WATERMARK WATE
+K WATERMARK WATERMARK WATERMARK WATERMARK W
+--- Page 9 ---
+AI datasets required
+We need separate datasets for different tasks.
+Dataset / resource Purpose
+FaceForensics++ Face manipulation research
+DFDC Deepfake detection research
+Celeb-DF Deepfake evaluation
+ForgeryNet Image and video forgery research
+Toxic Comment Classification Toxic text classification
+Carefully curated threat-message examplesThreat and blackmail classification
+Multilingual parallel text Translation evaluation
+Synthetic incident scenarios Complaint and threat workflow testing
+Dataset requirements:
+Verify licensing and permitted use.
+Use properly sourced datasets.
+Separate training, validation and testing data.
+Test on previously unseen media.
+Include genuine and manipulated examples.
+Avoid using real victims' intimate images.
+Never assume benchmark accuracy equals real-world accuracy.
+Important: We should not train a deepfake detector from scratch for the initial prototype.
+Evaluate existing models first.
+5. Database requirements
+We need PostgreSQL as the main database.
+Required tables:
+A
+RMARK WA
+ATERMARK WATERMA
+WATERMARK WATERMARK W
+RK WATERMARK WATERMARK WATERM
+RMARK WATERMARK WATERMARK WATERMARK W
+TERMARK WATERMARK WATERMARK WATERMARK WATERM
+WATERMARK WATERMARK WATERMARK WATERMARK WAT
+RK WATERMARK WATERMARK WATERMARK WATERMARK W
+MARK WATERMARK WATERMARK WATERMARK WATERMAR
+ERMARK WATERMARK WATERMARK WATERMARK WATERM
+WATERMARK WATERMARK WATERMARK WATERMARK WATE
+K WATERMARK WATERMARK WATERMARK WATERMARK W
+--- Page 10 ---
+Table Purpose
+users User accounts
+incidents Incident records
+evidence Uploaded evidence metadata
+analysis_reports AI analysis results
+threat_assessmentsIncident urgency assessments
+complaints Complaint drafts
+reporting_records Submission and reporting information
+case_activities Case timeline
+consent_records User permissions
+audit_logs Security and access history
+reporting_resources Official reporting directory
+follow_up_remindersPending actions
+Additional requirements:
+Foreign-key relationships.
+Database migrations.
+Indexes for frequently searched fields.
+User-level data isolation.
+Backup and restoration.
+Transaction management.
+Retention and deletion procedures.
+6. File storage requirements
+The evidence vault needs a separate storage system from the relational database.
+Recommended:
+Private S3-compatible object storage.
+A
+RMARK WA
+ATERMARK WATERMA
+WATERMARK WATERMARK W
+RK WATERMARK WATERMARK WATERM
+RMARK WATERMARK WATERMARK WATERMARK W
+TERMARK WATERMARK WATERMARK WATERMARK WATERM
+WATERMARK WATERMARK WATERMARK WATERMARK WAT
+RK WATERMARK WATERMARK WATERMARK WATERMARK W
+MARK WATERMARK WATERMARK WATERMARK WATERMAR
+ERMARK WATERMARK WATERMARK WATERMARK WATERM
+WATERMARK WATERMARK WATERMARK WATERMARK WATE
+K WATERMARK WATERMARK WATERMARK WATERMARK W
+--- Page 11 ---
+Encrypted file storage.
+SHA-256 fingerprinting.
+Unique internal filenames.
+Metadata stored in PostgreSQL.
+Short-lived signed download URLs.
+Upload limits.
+File signature validation.
+Do not save uploaded sensitive files in a publicly accessible folder.
+7. API requirements
+The frontend and backend need to communicate through APIs.
+Required endpoint groups:
+API group Main operations
+Authentication Register, login, logout
+Incidents Create, read, update, delete
+Evidence Upload, retrieve, verify, delete
+AI analysis Image, video and text analysis
+Threat assessmentAssess and retrieve
+Complaints Generate, edit, export
+Reporting Search official resources and save submission records
+Cases Track, update and view history
+Duplicate detectionCompare and identify matches
+Dashboard Summary and analytics
+Consent Grant, withdraw and review permissions
+All APIs must implement appropriate authentication, authorization and validation.
+8. External services and integrations
+A
+RMARK WA
+ATERMARK WATERMA
+WATERMARK WATERMARK W
+RK WATERMARK WATERMARK WATERM
+RMARK WATERMARK WATERMARK WATERMARK W
+TERMARK WATERMARK WATERMARK WATERMARK WATERM
+WATERMARK WATERMARK WATERMARK WATERMARK WAT
+RK WATERMARK WATERMARK WATERMARK WATERMARK W
+MARK WATERMARK WATERMARK WATERMARK WATERMAR
+ERMARK WATERMARK WATERMARK WATERMARK WATERM
+WATERMARK WATERMARK WATERMARK WATERMARK WATE
+K WATERMARK WATERMARK WATERMARK WATERMARK W
+--- Page 12 ---
+These are useful services to consider.
+Service / resource Purpose Requirement
+Gemini API or
+alternative
+Complaint generation and
+assistance Optional external AI
+Hugging Face Model discovery and
+inference Useful
+Supabase or managed
+PostgreSQL
+Database and
+authentication option Optional
+S3-compatible storage Evidence storage Recommended
+Redis Background processing Recommended
+Instagram official
+reporting Reporting guidance Official link
+Facebook official
+reporting Reporting guidance Official link
+YouTube official
+reporting Reporting guidance Official link
+WhatsApp official
+reporting Reporting guidance Official link
+Indian Cyber Crime
+Portal Official reporting guidanceImportant
+C2PA tools Media provenance
+inspection Advanced
+StopNCII External protection
+resource
+Referral/integration subject to
+authorization
+These services are not all mandatory. We should avoid unnecessary dependencies.
+9. Security and privacy requirements
+Mandatory from the beginning
+A
+RMARK WA
+ATERMARK WATERMA
+WATERMARK WATERMARK W
+RK WATERMARK WATERMARK WATERM
+RMARK WATERMARK WATERMARK WATERMARK W
+TERMARK WATERMARK WATERMARK WATERMARK WATERM
+WATERMARK WATERMARK WATERMARK WATERMARK WAT
+RK WATERMARK WATERMARK WATERMARK WATERMARK W
+MARK WATERMARK WATERMARK WATERMARK WATERMAR
+ERMARK WATERMARK WATERMARK WATERMARK WATERM
+WATERMARK WATERMARK WATERMARK WATERMARK WATE
+K WATERMARK WATERMARK WATERMARK WATERMARK W
+--- Page 13 ---
+Because SafeHER handles sensitive digital evidence, security is a core requirement, not a
+future enhancement.
+Authentication and authorization
+Secure registration and login.
+Password hashing using Argon2id or bcrypt.
+Session expiration.
+Role-based permissions.
+User-specific evidence access.
+Protection against unauthorized downloads.
+Rate limiting.
+Data protection
+HTTPS for all communication.
+Encryption at rest.
+Secure key management.
+Private storage buckets.
+Restricted database access.
+Minimal personal-data collection.
+Consent records.
+Data-retention controls.
+Secure deletion.
+File-upload security
+Validate MIME type and actual file signature.
+Restrict file sizes.
+Generate safe internal filenames.
+Reject unsupported files.
+Isolate untrusted file processing.
+Avoid executing uploaded files.
+Protect against malicious PDFs and media files.
+AI privacy
+Do not train models on user evidence without explicit, appropriate authorization.
+Do not send sensitive media to external AI providers without informed consent.
+Prevent private content from entering application logs.
+Separate AI findings from verified facts.
+Allow users to review generated documents.
+A
+RMARK WA
+ATERMARK WATERMA
+WATERMARK WATERMARK W
+RK WATERMARK WATERMARK WATERM
+RMARK WATERMARK WATERMARK WATERMARK W
+TERMARK WATERMARK WATERMARK WATERMARK WATERM
+WATERMARK WATERMARK WATERMARK WATERMARK WAT
+RK WATERMARK WATERMARK WATERMARK WATERMARK W
+MARK WATERMARK WATERMARK WATERMARK WATERMAR
+ERMARK WATERMARK WATERMARK WATERMARK WATERM
+WATERMARK WATERMARK WATERMARK WATERMARK WATE
+K WATERMARK WATERMARK WATERMARK WATERMARK W
+--- Page 14 ---
+Special victim-safety requirement
+If the system encounters suspected child sexual abuse material, it must not process it
+through the normal image-analysis workflow. It should stop ordinary handling and provide
+safe directions to appropriate authorities and support resources.
+10. UI/UX requirements
+The application must be simple enough for a person without technical knowledge to use
+during a stressful incident.
+Required screens
+Screen Purpose
+Landing page Explain SafeHER
+Registration/login Secure access
+Language selectionEnglish, Kannada, Hindi
+Main dashboard Overview
+New incident Create case
+Deepfake scanner Upload and analyze
+Evidence vault Manage evidence
+Threat assessmentReview urgency
+Complaint generator Prepare complaints
+Reporting assistantFind official reporting channels
+Case tracking Monitor progress
+Duplicate detectionFind similar evidence
+Victim support chat Multilingual guidance
+Privacy settings Consent and deletion
+A
+RMARK WA
+ATERMARK WATERMA
+WATERMARK WATERMARK W
+RK WATERMARK WATERMARK WATERM
+RMARK WATERMARK WATERMARK WATERMARK W
+TERMARK WATERMARK WATERMARK WATERMARK WATERM
+WATERMARK WATERMARK WATERMARK WATERMARK WAT
+RK WATERMARK WATERMARK WATERMARK WATERMARK W
+MARK WATERMARK WATERMARK WATERMARK WATERMAR
+ERMARK WATERMARK WATERMARK WATERMARK WATERM
+WATERMARK WATERMARK WATERMARK WATERMARK WATE
+K WATERMARK WATERMARK WATERMARK WATERMARK W
+--- Page 15 ---
+Screen Purpose
+Case insights Visual reports
+Design requirements
+Charcoal, slate and electric-blue theme.
+Professional cybersecurity aesthetic.
+Accessible typography.
+Responsive design.
+Mobile-friendly layouts.
+Clear warnings and confirmation messages.
+Accessible contrast.
+Minimal unnecessary animations.
+Victim-friendly language.
+11. Non-functional requirements
+These define how well the application must work.
+Requirement Expected behaviour
+Performance Fast navigation and responsive APIs
+Scalability Support growth in users and evidence
+Reliability Graceful handling of model and storage failures
+Security No unauthorized access to evidence
+Availability Recoverable deployment with backups
+MaintainabilityModular code and documented APIs
+Usability Simple victim-friendly workflows
+Accessibility Keyboard and screen-reader support
+ExplainabilityShow why AI produced its findings
+Portability Reproducible deployment through Docker
+A
+RMARK WA
+ATERMARK WATERMA
+WATERMARK WATERMARK W
+RK WATERMARK WATERMARK WATERM
+RMARK WATERMARK WATERMARK WATERMARK W
+TERMARK WATERMARK WATERMARK WATERMARK WATERM
+WATERMARK WATERMARK WATERMARK WATERMARK WAT
+RK WATERMARK WATERMARK WATERMARK WATERMARK W
+MARK WATERMARK WATERMARK WATERMARK WATERMAR
+ERMARK WATERMARK WATERMARK WATERMARK WATERM
+WATERMARK WATERMARK WATERMARK WATERMARK WATE
+K WATERMARK WATERMARK WATERMARK WATERMARK W
+--- Page 16 ---
+Requirement Expected behaviour
+Localization Support multiple languages
+Privacy Collect and retain only necessary data
+12. Testing requirements
+Every major module must have its own tests.
+Testing type What we need to verify
+Unit testing Individual functions
+Integration testing Frontend/backend/database connections
+API testing Endpoints and responses
+AI testing Precision, recall, F1 and false positives
+Security testing Authentication and access control
+File testing Upload, hash and integrity
+Database testing Relationships and transactions
+UI testing User workflows
+Multilingual testingTranslation quality
+Performance testingResponse time and resource usage
+End-to-end testing Complete incident workflow
+Minimum acceptance criteria
+Before calling the prototype functional:
+1. A user can create an incident.
+2. A user can upload supported test media.
+3. Original evidence can be preserved securely.
+4. SHA-256 is generated correctly.
+A
+RMARK WA
+ATERMARK WATERMA
+WATERMARK WATERMARK W
+RK WATERMARK WATERMARK WATERM
+RMARK WATERMARK WATERMARK WATERMARK W
+TERMARK WATERMARK WATERMARK WATERMARK WATERM
+WATERMARK WATERMARK WATERMARK WATERMARK WAT
+RK WATERMARK WATERMARK WATERMARK WATERMARK W
+MARK WATERMARK WATERMARK WATERMARK WATERMAR
+ERMARK WATERMARK WATERMARK WATERMARK WATERM
+WATERMARK WATERMARK WATERMARK WATERMARK WATE
+K WATERMARK WATERMARK WATERMARK WATERMARK W
+--- Page 17 ---
+5. Integrity verification works.
+6. AI analysis returns structured results.
+7. Threat assessment explains its reasoning.
+8. Complaint generation uses actual incident data.
+9. PDF export works.
+10. Official reporting resources are accessible.
+11. Cases can be tracked.
+12. Duplicate detection returns meaningful results.
+13. Language switching works.
+14. Unauthorized users cannot access another user's evidence.
+15. The complete workflow works from beginning to end.
+13. Deployment requirements
+For the hackathon prototype:
+Component Suggested option
+Frontend hostingVercel or equivalent
+Backend hostingRender, Railway or equivalent
+Database Managed PostgreSQL
+Evidence storage Private S3-compatible storage
+AI inference Local or cloud inference
+Background tasksRedis + worker
+Source control GitHub
+ContainerizationDocker
+Monitoring Application error and health monitoring
+Before deploying, configure:
+Environment variables.
+API keys.
+Database credentials.
+Storage credentials.
+HTTPS.
+A
+RMARK WA
+ATERMARK WATERMA
+WATERMARK WATERMARK W
+RK WATERMARK WATERMARK WATERM
+RMARK WATERMARK WATERMARK WATERMARK W
+TERMARK WATERMARK WATERMARK WATERMARK WATERM
+WATERMARK WATERMARK WATERMARK WATERMARK WAT
+RK WATERMARK WATERMARK WATERMARK WATERMARK W
+MARK WATERMARK WATERMARK WATERMARK WATERMAR
+ERMARK WATERMARK WATERMARK WATERMARK WATERM
+WATERMARK WATERMARK WATERMARK WATERMARK WATE
+K WATERMARK WATERMARK WATERMARK WATERMARK W
+--- Page 18 ---
+CORS restrictions.
+Backup policy.
+Error handling.
+Resource limits.
+Never commit .env files, API keys or private evidence to GitHub.
+14. Documentation requirements
+The team should prepare these documents:
+1. Project requirements specification.
+2. Software architecture document.
+3. Database schema.
+4. API documentation.
+5. AI model documentation.
+6. Dataset and licensing documentation.
+7. Privacy policy.
+8. User consent explanation.
+9. Security documentation.
+10. Testing report.
+11. Installation instructions.
+12. Deployment instructions.
+13. User guide.
+14. Hackathon presentation.
+15. Demonstration script.
+15. Team and collaboration requirements
+For your three-member team:
+Member Main responsibilityRequired skills
+Member 1AI/ML Python, PyTorch, NLP, computer vision
+Member 2Backend/security FastAPI, SQL, PostgreSQL, authentication
+Member 3Frontend/product React, TypeScript, Tailwind, API integration
+All three must know how to use Git and participate in integration testing.
+A
+RMARK WA
+ATERMARK WATERMA
+WATERMARK WATERMARK W
+RK WATERMARK WATERMARK WATERM
+RMARK WATERMARK WATERMARK WATERMARK W
+TERMARK WATERMARK WATERMARK WATERMARK WATERM
+WATERMARK WATERMARK WATERMARK WATERMARK WAT
+RK WATERMARK WATERMARK WATERMARK WATERMARK W
+MARK WATERMARK WATERMARK WATERMARK WATERMAR
+ERMARK WATERMARK WATERMARK WATERMARK WATERM
+WATERMARK WATERMARK WATERMARK WATERMARK WATE
+K WATERMARK WATERMARK WATERMARK WATERMARK W
+--- Page 19 ---
+16. What is mandatory versus optional?
+We should not install every tool and service immediately. This is the recommended
+acquisition and implementation priority.
+Requirement priority matrix
+P0 – Mandatory
+Must work in the first complete prototype
+React + FastAPI
+PostgreSQL
+Authentication
+Incident creation
+Image analysis
+Evidence Vault
+SHA-256
+Threat assessment
+Complaint generation
+PDF export
+Reporting links
+Case tracking
+Privacy protection
+P1 – Important
+Should be implemented before final hackathon submission
+Video analysis
+Duplicate detection
+Kannada and Hindi support
+Evidence completeness assistant
+Dashboard analytics
+Follow-up reminders
+Advanced access controls
+P2 – Innovation
+Advanced capabilities for differentiation
+Evidence relationship graph
+C2PA provenance inspection
+A
+RMARK WA
+ATERMARK WATERMA
+WATERMARK WATERMARK W
+RK WATERMARK WATERMARK WATERM
+RMARK WATERMARK WATERMARK WATERMARK W
+TERMARK WATERMARK WATERMARK WATERMARK WATERM
+WATERMARK WATERMARK WATERMARK WATERMARK WAT
+RK WATERMARK WATERMARK WATERMARK WATERMARK W
+MARK WATERMARK WATERMARK WATERMARK WATERMAR
+ERMARK WATERMARK WATERMARK WATERMARK WATERM
+WATERMARK WATERMARK WATERMARK WATERMARK WATE
+K WATERMARK WATERMARK WATERMARK WATERMARK W
+--- Page 20 ---
+Advanced temporal video analysis
+Audio deepfake detection
+Privacy-preserving hash workflows
+Global reporting knowledge engine
+Authorized platform integrations
+17. Complete requirements acquisition
+checklist
+Use this as your team's procurement and setup checklist.
+Team setup tracker
+0/40
+Development tools
+Python
+Node.js and npm
+Git and GitHub
+IDE
+Postman
+Docker
+Backend and database
+FastAPI
+Pydantic
+SQLAlchemy
+PostgreSQL
+Alembic
+Authentication system
+Frontend
+A
+RMARK WA
+ATERMARK WATERMA
+WATERMARK WATERMARK W
+RK WATERMARK WATERMARK WATERM
+RMARK WATERMARK WATERMARK WATERMARK W
+TERMARK WATERMARK WATERMARK WATERMARK WATERM
+WATERMARK WATERMARK WATERMARK WATERMARK WAT
+RK WATERMARK WATERMARK WATERMARK WATERMARK W
+MARK WATERMARK WATERMARK WATERMARK WATERMAR
+ERMARK WATERMARK WATERMARK WATERMARK WATERM
+WATERMARK WATERMARK WATERMARK WATERMARK WATE
+K WATERMARK WATERMARK WATERMARK WATERMARK W
+--- Page 21 ---
+React
+TypeScript
+Tailwind CSS
+React Router
+Recharts
+Form validation library
+AI and ML
+PyTorch
+Hugging Face
+OpenCV
+Pillow
+Scikit-learn
+Deepfake detection model
+Toxicity/threat model
+Multilingual model or API
+Evidence and security
+SHA-256 implementation
+Perceptual hashing
+Private object storage
+Encryption and key management
+Access control
+Audit logging
+Consent management
+Deployment and testing
+Cloud hosting
+A
+RMARK WA
+ATERMARK WATERMA
+WATERMARK WATERMARK W
+RK WATERMARK WATERMARK WATERM
+RMARK WATERMARK WATERMARK WATERMARK W
+TERMARK WATERMARK WATERMARK WATERMARK WATERM
+WATERMARK WATERMARK WATERMARK WATERMARK WAT
+RK WATERMARK WATERMARK WATERMARK WATERMARK W
+MARK WATERMARK WATERMARK WATERMARK WATERMAR
+ERMARK WATERMARK WATERMARK WATERMARK WATERM
+WATERMARK WATERMARK WATERMARK WATERMARK WATE
+K WATERMARK WATERMARK WATERMARK WATERMARK W
+--- Page 22 ---
+HTTPS domain
+Redis/background worker if needed
+Pytest
+Playwright
+Backup and recovery
+Monitoring
+Reset checklist
+18. What I recommend we do next
+Do not start downloading all these packages yet.
+We have to inspect your ZIP first because some of these requirements may already be
+implemented.
+Our actual implementation sequence should be:
+1. ZIP project audit.
+2. Existing technology and dependency identification.
+3. Requirement-to-code mapping.
+4. Identify reusable components.
+5. Identify missing components.
+6. Finalize the exact software stack.
+7. Prepare the database and architecture.
+8. Implement, test and integrate one module at a time.
+My recommendation: First complete the P0 requirements, then P1, and finally select the
+strongest P2 innovations for the global hackathon demonstration.
+This way, SafeHER will become a working end-to-end product rather than an ambitious project
+with many unfinished features.
+A
+RMARK WA
+ATERMARK WATERMA
+WATERMARK WATERMARK W
+RK WATERMARK WATERMARK WATERM
+RMARK WATERMARK WATERMARK WATERMARK W
+TERMARK WATERMARK WATERMARK WATERMARK WATERM
+WATERMARK WATERMARK WATERMARK WATERMARK WAT
+RK WATERMARK WATERMARK WATERMARK WATERMARK W
+MARK WATERMARK WATERMARK WATERMARK WATERMAR
+ERMARK WATERMARK WATERMARK WATERMARK WATERM
+WATERMARK WATERMARK WATERMARK WATERMARK WATE
+K WATERMARK WATERMARK WATERMARK WATERMARK W

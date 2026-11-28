@@ -1,0 +1,632 @@
+--- Page 1 ---
+SAFEHER — TECHNOLOGY ADAPTATION &
+INTEGRATION INSTRUCTIONS
+Project: SafeHER – AI-Powered Digital Abuse Intelligence & Evidence Response Platform
+Objective: Adapt the recommended technologies into the existing implementation while
+preserving completed work, maintaining compatibility and improving the product's technical
+quality.
+COMMON INSTRUCTIONS FOR ALL THREE MEMBERS
+Before making changes:
+1. Inspect your existing module and all relevant files.
+2. Identify completed, partially completed and missing functionality.
+3. Identify technologies already being used.
+4. Check whether an equivalent capability already exists.
+5. Identify integration dependencies with the other two members.
+6. Prepare a proposed change plan.
+7. Do not immediately modify existing code.
+Strict rules
+Do not restart or recreate the project.
+Do not delete working implementations.
+Do not overwrite another member's work.
+Do not install unnecessary dependencies.
+Do not introduce duplicate libraries for the same functionality.
+Do not hardcode fake outputs or success messages.
+Maintain existing API contracts unless changes are discussed and approved.
+Follow secure coding practices.
+Add meaningful tests.
+Document every new dependency and configuration requirement.
+Do not claim a technology is integrated until it is actually working and tested.
+After preparing your audit, wait for approval before making changes.
+PROMPT 1 — MEMBER 1: AI/ML ENGINEER
+A
+RMARK WA
+ATERMARK WATERMA
+WATERMARK WATERMARK W
+RK WATERMARK WATERMARK WATERM
+RMARK WATERMARK WATERMARK WATERMARK W
+TERMARK WATERMARK WATERMARK WATERMARK WATERM
+WATERMARK WATERMARK WATERMARK WATERMARK WAT
+RK WATERMARK WATERMARK WATERMARK WATERMARK W
+MARK WATERMARK WATERMARK WATERMARK WATERMAR
+ERMARK WATERMARK WATERMARK WATERMARK WATERM
+WATERMARK WATERMARK WATERMARK WATERMARK WATE
+K WATERMARK WATERMARK WATERMARK WATERMARK W
+--- Page 2 ---
+Your responsibility
+You own the SafeHER AI Intelligence Layer.
+Your existing implementation must be strengthened with appropriate model-management,
+inference-optimization, provenance and multilingual AI capabilities.
+Technologies to evaluate and adapt
+1. MLflow — Model Experiment Tracking
+Purpose:
+Track experiments.
+Record model configurations.
+Store evaluation metrics.
+Compare model versions.
+Improve reproducibility.
+Apply to:
+Deepfake image detection.
+Video analysis.
+Threat assessment.
+NLP experiments.
+Requirements:
+Record model name and version.
+Record dataset and evaluation configuration.
+Track precision, recall, F1-score and inference time.
+Avoid storing sensitive victim evidence or personally identifiable information in
+experiment logs.
+Keep model artifacts and experiment metadata secure.
+Do not add MLflow merely to create a dashboard. It must support actual model development
+and evaluation.
+2. ONNX Runtime — Model Inference Optimization
+Purpose:
+Optimize compatible models.
+Benchmark inference performance.
+A
+RMARK WA
+ATERMARK WATERMA
+WATERMARK WATERMARK W
+RK WATERMARK WATERMARK WATERM
+RMARK WATERMARK WATERMARK WATERMARK W
+TERMARK WATERMARK WATERMARK WATERMARK WATERM
+WATERMARK WATERMARK WATERMARK WATERMARK WAT
+RK WATERMARK WATERMARK WATERMARK WATERMARK W
+MARK WATERMARK WATERMARK WATERMARK WATERMAR
+ERMARK WATERMARK WATERMARK WATERMARK WATERM
+WATERMARK WATERMARK WATERMARK WATERMARK WATE
+K WATERMARK WATERMARK WATERMARK WATERMARK W
+--- Page 3 ---
+Potentially reduce resource consumption.
+Tasks:
+Identify models that can be exported to ONNX.
+Verify numerical consistency between original and exported models.
+Compare inference time and memory usage.
+Document hardware and benchmark conditions.
+Retain the original PyTorch implementation as a fallback.
+Do not replace a working PyTorch model without measurable benefits.
+3. C2PA — Content Provenance Inspection
+Purpose:
+Inspect available content credentials.
+Extract provenance information when present.
+Provide additional context for media analysis.
+Tasks:
+Research an appropriate C2PA-compatible implementation.
+Inspect supported image/video formats.
+Extract available credential and provenance information.
+Validate manifest information where supported.
+Return a structured provenance result.
+Important:
+Missing credentials do not prove that content is fake.
+Valid credentials do not independently guarantee that all content is truthful.
+C2PA results must be separate from deepfake model predictions.
+4. IndicTrans2 — Indian-Language Translation
+Purpose:
+Support multilingual assistance.
+Assist translation of user-provided content.
+Support English, Kannada and Hindi workflows.
+Tasks:
+Evaluate model availability and license.
+Verify language-pair support.
+A
+RMARK WA
+ATERMARK WATERMA
+WATERMARK WATERMARK W
+RK WATERMARK WATERMARK WATERM
+RMARK WATERMARK WATERMARK WATERMARK W
+TERMARK WATERMARK WATERMARK WATERMARK WATERM
+WATERMARK WATERMARK WATERMARK WATERMARK WAT
+RK WATERMARK WATERMARK WATERMARK WATERMARK W
+MARK WATERMARK WATERMARK WATERMARK WATERMAR
+ERMARK WATERMARK WATERMARK WATERMARK WATERM
+WATERMARK WATERMARK WATERMARK WATERMARK WATE
+K WATERMARK WATERMARK WATERMARK WATERMARK W
+--- Page 4 ---
+Benchmark translation quality.
+Preserve original text.
+Provide translated text separately.
+Flag uncertain translations.
+Avoid silently changing the meaning of threats or complaints.
+Coordinate with Member 3, who owns the multilingual user interface.
+5. Whisper — Optional Speech Recognition
+Evaluate only if voice-based incident descriptions are included in the approved product scope.
+Possible uses:
+Convert user-provided audio into text.
+Support speech-based incident documentation.
+Requirements:
+Preserve the original audio.
+Keep the transcript separate.
+Include transcription uncertainty.
+Respect user consent.
+Do not claim speaker identity verification.
+Do not prioritize this over image/video and threat analysis.
+Your AI/ML implementation priorities
+Priority 1:
+Reliable model architecture.
+Image deepfake analysis.
+Threat assessment.
+Evaluation methodology.
+Structured outputs.
+Priority 2:
+Video analysis.
+MLflow experiment tracking.
+C2PA provenance inspection.
+Priority 3:
+A
+RMARK WA
+ATERMARK WATERMA
+WATERMARK WATERMARK W
+RK WATERMARK WATERMARK WATERM
+RMARK WATERMARK WATERMARK WATERMARK W
+TERMARK WATERMARK WATERMARK WATERMARK WATERM
+WATERMARK WATERMARK WATERMARK WATERMARK WAT
+RK WATERMARK WATERMARK WATERMARK WATERMARK W
+MARK WATERMARK WATERMARK WATERMARK WATERMAR
+ERMARK WATERMARK WATERMARK WATERMARK WATERM
+WATERMARK WATERMARK WATERMARK WATERMARK WATE
+K WATERMARK WATERMARK WATERMARK WATERMARK W
+--- Page 5 ---
+ONNX optimization.
+IndicTrans2.
+Whisper, if justified.
+Required output
+Before implementation, submit:
+1. Existing AI architecture.
+2. Current models and their actual purposes.
+3. New technologies already present, if any.
+4. Proposed technologies to add.
+5. Compatibility and dependency analysis.
+6. Updated AI architecture.
+7. Integration requirements from Member 2.
+8. Integration requirements from Member 3.
+9. Implementation sequence.
+10. Acceptance criteria.
+After approval, implement incrementally and provide actual test results.
+PROMPT 2 — MEMBER 2: BACKEND,
+DATABASE & CYBERSECURITY ENGINEER
+Your responsibility
+You own the SafeHER backend, evidence infrastructure, database, security and case-
+management APIs.
+Your task is to strengthen the existing backend using appropriate storage, background
+processing, malware scanning and privacy technologies.
+Technologies to evaluate and adapt
+1. MinIO — Private Evidence Object Storage
+Purpose:
+Store uploaded evidence separately from database records.
+A
+RMARK WA
+ATERMARK WATERMA
+WATERMARK WATERMARK W
+RK WATERMARK WATERMARK WATERM
+RMARK WATERMARK WATERMARK WATERMARK W
+TERMARK WATERMARK WATERMARK WATERMARK WATERM
+WATERMARK WATERMARK WATERMARK WATERMARK WAT
+RK WATERMARK WATERMARK WATERMARK WATERMARK W
+MARK WATERMARK WATERMARK WATERMARK WATERMAR
+ERMARK WATERMARK WATERMARK WATERMARK WATERM
+WATERMARK WATERMARK WATERMARK WATERMARK WATE
+K WATERMARK WATERMARK WATERMARK WATERMARK W
+--- Page 6 ---
+Support images, videos, documents and other permitted evidence.
+Provide an S3-compatible storage interface.
+Tasks:
+Inspect the current storage implementation.
+Determine whether object storage is required.
+Design private buckets.
+Implement controlled upload and retrieval.
+Configure access permissions.
+Support file metadata and evidence IDs.
+Implement safe deletion and retention procedures.
+Protect storage credentials.
+Important:
+PostgreSQL should store metadata and relationships, not large media files.
+Original evidence must be preserved.
+Never expose public evidence URLs by default.
+Use controlled, short-lived access where appropriate.
+If an equivalent secure object-storage solution already exists, evaluate reuse rather than
+introducing MinIO unnecessarily.
+2. Celery + Redis — Background Processing
+Purpose:
+Handle long-running operations.
+Avoid blocking API requests.
+Support scalable task processing.
+Potential tasks:
+Video analysis.
+AI inference.
+Malware scanning.
+PDF report generation.
+Large-file processing.
+Tasks:
+Inspect current synchronous workflows.
+Identify which operations genuinely need background processing.
+Define task states:
+A
+RMARK WA
+ATERMARK WATERMA
+WATERMARK WATERMARK W
+RK WATERMARK WATERMARK WATERM
+RMARK WATERMARK WATERMARK WATERMARK W
+TERMARK WATERMARK WATERMARK WATERMARK WATERM
+WATERMARK WATERMARK WATERMARK WATERMARK WAT
+RK WATERMARK WATERMARK WATERMARK WATERMARK W
+MARK WATERMARK WATERMARK WATERMARK WATERMAR
+ERMARK WATERMARK WATERMARK WATERMARK WATERM
+WATERMARK WATERMARK WATERMARK WATERMARK WATE
+K WATERMARK WATERMARK WATERMARK WATERMARK W
+--- Page 7 ---
+Queued.
+Processing.
+Completed.
+Failed.
+Cancelled, where supported.
+Implement controlled retries.
+Handle timeouts.
+Prevent duplicate processing.
+Ensure failed jobs do not corrupt evidence records.
+Coordinate task request and response formats with Member 1.
+3. ClamAV — Malware Scanning
+Purpose:
+Scan uploaded files for known malware before allowing them into normal processing
+workflows.
+Tasks:
+Inspect the file-upload pipeline.
+Integrate malware scanning before AI processing.
+Define clean, suspicious, failed and unavailable scan states.
+Quarantine suspicious files.
+Prevent unsafe files from reaching AI services.
+Handle scanner unavailability safely.
+Important:
+Malware scanning does not detect deepfakes.
+A clean result does not prove that a file is safe in every respect.
+Do not automatically expose or execute uploaded files.
+4. Microsoft Presidio — Sensitive Information Detection
+Purpose:
+Identify sensitive personal information in supported text workflows.
+Assist privacy-aware redaction.
+Tasks:
+Evaluate supported entity types.
+Test on English, Kannada and Hindi workflows where supported.
+A
+RMARK WA
+ATERMARK WATERMA
+WATERMARK WATERMARK W
+RK WATERMARK WATERMARK WATERM
+RMARK WATERMARK WATERMARK WATERMARK W
+TERMARK WATERMARK WATERMARK WATERMARK WATERM
+WATERMARK WATERMARK WATERMARK WATERMARK WAT
+RK WATERMARK WATERMARK WATERMARK WATERMARK W
+MARK WATERMARK WATERMARK WATERMARK WATERMAR
+ERMARK WATERMARK WATERMARK WATERMARK WATERM
+WATERMARK WATERMARK WATERMARK WATERMARK WATE
+K WATERMARK WATERMARK WATERMARK WATERMARK W
+--- Page 8 ---
+Define redaction policies.
+Apply redaction only to selected derived outputs.
+Preserve original evidence.
+Ensure redacted complaint exports do not silently change factual meaning.
+Coordinate with Member 3 on user-facing privacy and redaction controls.
+5. OpenTelemetry — Observability
+Purpose:
+Understand system performance.
+Trace failures across services.
+Monitor long-running AI workflows.
+Tasks:
+Add appropriate traces to backend requests.
+Track AI task processing times.
+Monitor errors and timeouts.
+Correlate requests using safe identifiers.
+Avoid logging sensitive evidence content, passwords, tokens or personal data.
+Document monitoring configuration.
+Backend and cybersecurity priorities
+Priority 1:
+Authentication and authorization.
+Secure evidence ingestion.
+SHA-256 integrity checks.
+Database and API reliability.
+Secure private storage.
+File validation and upload limits.
+Priority 2:
+ClamAV integration.
+Celery and Redis, if long-running tasks require them.
+Evidence retention and deletion.
+Security logging.
+Priority 3:
+Presidio.
+A
+RMARK WA
+ATERMARK WATERMA
+WATERMARK WATERMARK W
+RK WATERMARK WATERMARK WATERM
+RMARK WATERMARK WATERMARK WATERMARK W
+TERMARK WATERMARK WATERMARK WATERMARK WATERM
+WATERMARK WATERMARK WATERMARK WATERMARK WAT
+RK WATERMARK WATERMARK WATERMARK WATERMARK W
+MARK WATERMARK WATERMARK WATERMARK WATERMAR
+ERMARK WATERMARK WATERMARK WATERMARK WATERM
+WATERMARK WATERMARK WATERMARK WATERMARK WATE
+K WATERMARK WATERMARK WATERMARK WATERMARK W
+--- Page 9 ---
+OpenTelemetry.
+Advanced storage and performance improvements.
+Required output
+Before implementation, submit:
+1. Existing backend architecture.
+2. Current storage mechanism.
+3. Current database design.
+4. Current authentication and authorization status.
+5. Existing background-processing capabilities.
+6. Existing security controls.
+7. New technology integration plan.
+8. API changes required.
+9. Dependencies and deployment requirements.
+10. Integration requirements from Members 1 and 3.
+11. Security and acceptance tests.
+Do not modify existing code until the integration plan is approved.
+PROMPT 3 — MEMBER 3: FRONTEND,
+PRODUCT & VICTIM EXPERIENCE ENGINEER
+Your responsibility
+You own the SafeHER frontend, user workflows, complaint generator, reporting assistant,
+multilingual interface and dashboard.
+Your task is to adapt the user interface to support the improved backend and AI capabilities
+without adding unnecessary frontend complexity.
+Technologies and capabilities to adapt
+1. MinIO Evidence Workflow Integration
+Coordinate with Member 2.
+Frontend requirements:
+A
+RMARK WA
+ATERMARK WATERMA
+WATERMARK WATERMARK W
+RK WATERMARK WATERMARK WATERM
+RMARK WATERMARK WATERMARK WATERMARK W
+TERMARK WATERMARK WATERMARK WATERMARK WATERM
+WATERMARK WATERMARK WATERMARK WATERMARK WAT
+RK WATERMARK WATERMARK WATERMARK WATERMARK W
+MARK WATERMARK WATERMARK WATERMARK WATERMAR
+ERMARK WATERMARK WATERMARK WATERMARK WATERM
+WATERMARK WATERMARK WATERMARK WATERMARK WATE
+K WATERMARK WATERMARK WATERMARK WATERMARK W
+--- Page 10 ---
+Secure evidence upload.
+Upload progress.
+File validation feedback.
+Malware scanning status.
+Evidence metadata display.
+Evidence processing status.
+Controlled evidence access.
+Clear failure and retry messages.
+Never expose storage credentials or private storage configuration in frontend code.
+2. Celery + Redis Task Status Integration
+Coordinate with Members 1 and 2.
+Frontend requirements:
+Show queued, processing, completed and failed states.
+Display meaningful progress where the backend provides it.
+Handle long-running video analysis.
+Allow users to understand when an analysis is unavailable.
+Avoid duplicate submissions caused by repeated clicks.
+Refresh task status through an approved API mechanism.
+Do not invent processing percentages if the backend does not provide them.
+3. AI Results Interface
+Coordinate with Member 1.
+Display:
+Analysis ID.
+Evidence reference.
+Model name/version where appropriate.
+Findings.
+Score and its correct meaning.
+Explanation.
+Limitations.
+Processing status.
+Next-step guidance.
+Important:
+Never display preliminary AI analysis as a forensic verdict.
+A
+RMARK WA
+ATERMARK WATERMA
+WATERMARK WATERMARK W
+RK WATERMARK WATERMARK WATERM
+RMARK WATERMARK WATERMARK WATERMARK W
+TERMARK WATERMARK WATERMARK WATERMARK WATERM
+WATERMARK WATERMARK WATERMARK WATERMARK WAT
+RK WATERMARK WATERMARK WATERMARK WATERMARK W
+MARK WATERMARK WATERMARK WATERMARK WATERMAR
+ERMARK WATERMARK WATERMARK WATERMARK WATERM
+WATERMARK WATERMARK WATERMARK WATERMARK WATE
+K WATERMARK WATERMARK WATERMARK WATERMARK W
+--- Page 11 ---
+Clearly distinguish model scores from calibrated confidence.
+Provide an uncertain result state.
+Do not use alarming or accusatory language.
+4. Multilingual Support
+Work with Member 1 on IndicTrans2 evaluation.
+Initial languages:
+English.
+Kannada.
+Hindi.
+Frontend requirements:
+Language selection.
+Localized navigation and labels.
+Translation of supported guidance.
+Original and translated text visibility where useful.
+Clear warning when a translation requires human review.
+Preserve original complaint content.
+Do not assume every language translation is equally reliable.
+5. Presidio Privacy and Redaction Interface
+Coordinate with Member 2.
+Frontend requirements:
+Show when sensitive information has been detected.
+Provide user-controlled redaction options.
+Preview redacted outputs.
+Preserve the original evidence.
+Make clear which version is being exported or shared.
+6. OpenTelemetry and Monitoring Awareness
+The frontend should:
+Display useful error messages.
+Provide request or correlation IDs where appropriate.
+Avoid displaying internal stack traces.
+Avoid sending sensitive evidence content through analytics or telemetry.
+A
+RMARK WA
+ATERMARK WATERMA
+WATERMARK WATERMARK W
+RK WATERMARK WATERMARK WATERM
+RMARK WATERMARK WATERMARK WATERMARK W
+TERMARK WATERMARK WATERMARK WATERMARK WATERM
+WATERMARK WATERMARK WATERMARK WATERMARK WAT
+RK WATERMARK WATERMARK WATERMARK WATERMARK W
+MARK WATERMARK WATERMARK WATERMARK WATERMAR
+ERMARK WATERMARK WATERMARK WATERMARK WATERM
+WATERMARK WATERMARK WATERMARK WATERMARK WATE
+K WATERMARK WATERMARK WATERMARK WATERMARK W
+--- Page 12 ---
+7. C2PA Provenance Display
+Coordinate with Member 1.
+If provenance information becomes available, provide a separate section showing:
+Credentials detected or not detected.
+Verification status.
+Available creator/editor information.
+Relevant provenance history.
+Limitations.
+Do not combine provenance status into a simplistic fake/real label.
+Frontend priorities
+Priority 1:
+Complete incident and evidence workflow.
+AI result display.
+Case tracking.
+Complaint generator.
+Reporting guidance.
+Priority 2:
+Background task status.
+Multilingual interface.
+Privacy and redaction controls.
+Priority 3:
+Provenance visualization.
+Advanced dashboard and workflow improvements.
+Required output
+Before implementation, submit:
+1. Existing frontend architecture.
+2. Existing screens and workflows.
+3. Current API integration status.
+4. Existing upload and analysis experience.
+5. New capabilities required.
+A
+RMARK WA
+ATERMARK WATERMA
+WATERMARK WATERMARK W
+RK WATERMARK WATERMARK WATERM
+RMARK WATERMARK WATERMARK WATERMARK W
+TERMARK WATERMARK WATERMARK WATERMARK WATERM
+WATERMARK WATERMARK WATERMARK WATERMARK WAT
+RK WATERMARK WATERMARK WATERMARK WATERMARK W
+MARK WATERMARK WATERMARK WATERMARK WATERMAR
+ERMARK WATERMARK WATERMARK WATERMARK WATERM
+WATERMARK WATERMARK WATERMARK WATERMARK WATE
+K WATERMARK WATERMARK WATERMARK WATERMARK W
+--- Page 13 ---
+6. UI changes and components.
+7. API dependencies.
+8. Integration requirements from Members 1 and 2.
+9. Accessibility and responsive-design requirements.
+10. Testing and acceptance criteria.
+Do not modify code until the integration plan is approved.
+SHARED TEAM INTEGRATION
+REQUIREMENTS
+All three members must follow these rules.
+1. Technology integration register
+Maintain one shared document with:
+Technology Owner Purpose Status Dependencies
+MLflow Member 1 Model experiments Pending
+review AI models
+ONNX RuntimeMember 1 Inference optimizationPending
+review
+Compatible
+models
+C2PA Member 1 Provenance inspectionPending
+review Media pipeline
+IndicTrans2 Members 1
++ 3
+Indian-language
+translation
+Pending
+review AI and UI
+MinIO Member 2 Evidence object storage Pending
+review Backend
+Celery + Redis Members 1
++ 2
+Background AI
+processing
+Pending
+review AI and backend
+ClamAV Member 2 Malware scanning Pending
+review Upload pipeline
+A
+RMARK WA
+ATERMARK WATERMA
+WATERMARK WATERMARK W
+RK WATERMARK WATERMARK WATERM
+RMARK WATERMARK WATERMARK WATERMARK W
+TERMARK WATERMARK WATERMARK WATERMARK WATERM
+WATERMARK WATERMARK WATERMARK WATERMARK WAT
+RK WATERMARK WATERMARK WATERMARK WATERMARK W
+MARK WATERMARK WATERMARK WATERMARK WATERMAR
+ERMARK WATERMARK WATERMARK WATERMARK WATERM
+WATERMARK WATERMARK WATERMARK WATERMARK WATE
+K WATERMARK WATERMARK WATERMARK WATERMARK W
+--- Page 14 ---
+Technology Owner Purpose Status Dependencies
+Presidio Members 2
++ 3
+Sensitive data
+detection/redaction
+Pending
+review Backend and UI
+OpenTelemetry Shared Observability Pending
+review
+Application
+services
+2. Integration rules
+Every new dependency must have an identified purpose.
+Every new service must have configuration and documentation.
+Every API change must be communicated.
+Every module must have tests.
+All members must use compatible schemas and IDs.
+Sensitive evidence must remain protected.
+Deployment requirements must be documented.
+3. Definition of done
+A technology is considered integrated only when:
+1. It is installed and configured correctly.
+2. It works with the existing application.
+3. Its expected functionality is demonstrated.
+4. Failure cases are handled.
+5. Security implications are reviewed.
+6. Relevant tests pass.
+7. Documentation is updated.
+8. Other affected members confirm integration.
+4. Final instruction
+Do not stop your current development just to add every technology listed here.
+First audit your existing implementation, then identify where each technology provides real
+value. Submit your proposed changes to the Team Leader for approval.
+Our goal is not to maximize the technology count. Our goal is to deliver a reliable, secure,
+measurable and fully integrated SafeHER platform.
+A
+RMARK WA
+ATERMARK WATERMA
+WATERMARK WATERMARK W
+RK WATERMARK WATERMARK WATERM
+RMARK WATERMARK WATERMARK WATERMARK W
+TERMARK WATERMARK WATERMARK WATERMARK WATERM
+WATERMARK WATERMARK WATERMARK WATERMARK WAT
+RK WATERMARK WATERMARK WATERMARK WATERMARK W
+MARK WATERMARK WATERMARK WATERMARK WATERMAR
+ERMARK WATERMARK WATERMARK WATERMARK WATERM
+WATERMARK WATERMARK WATERMARK WATERMARK WATE
+K WATERMARK WATERMARK WATERMARK WATERMARK W

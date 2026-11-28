@@ -1,0 +1,16 @@
+repository,github_url,category,license,weighted_score,classification,decision_reason
+c2pa-org/public-testfiles,https://github.com/c2pa-org/public-testfiles,C2PA Testing,CC BY-SA 4.0,92.0,A - Strong integration candidate,Genuine C2PA valid and negative test fixtures; exposed real c2pa_service.py is_valid() bug
+h2non/filetype.py,https://github.com/h2non/filetype.py,Digital Forensics,MIT,91.5,A - Strong integration candidate,Dependency-free magic-byte MIME/extension verification to detect spoofed uploads
+JohannesBuchner/imagehash,https://github.com/JohannesBuchner/imagehash,Digital Forensics,BSD-2-Clause,90.5,A - Strong integration candidate,Perceptual hashing (pHash/dHash/aHash) for near-duplicate evidence correlation
+ianare/exif-py,https://github.com/ianare/exif-py,Digital Forensics,BSD-3-Clause,89.0,A - Strong integration candidate,Pure-Python EXIF/TIFF/GPS metadata extraction via ExifRead without binary MakerNote bloat
+aquasecurity/trivy,https://github.com/aquasecurity/trivy,Security & CI/CD,Apache-2.0,93.0,A - Strong integration candidate,Integrated into GitHub Actions CI for filesystem vulnerability/secret/misconfig scanning
+anchore/syft,https://github.com/anchore/syft,Supply-Chain SBOM,Apache-2.0,91.0,A - Strong integration candidate,Integrated into GitHub Actions CI for CycloneDX SBOM generation alongside generate_sbom.py
+ossf/scorecard,https://github.com/ossf/scorecard,Supply-Chain Security,Apache-2.0,88.5,A - Strong integration candidate,Integrated into .github/workflows/scorecard.yml for automated repository security posture checks
+PyCQA/bandit,https://github.com/PyCQA/bandit,Static Security,Apache-2.0,90.0,A - Strong integration candidate,Already integrated in .github/workflows/ci.yml for Python SAST
+Cisco-Talos/clamav,https://github.com/Cisco-Talos/clamav,Malware Scanning,GPL-2.0-only,82.0,B - Reference / Container Service,Already wired via isolated clamav/clamav Docker service and INSTREAM TCP protocol in malware_scanner.py; GPL-2.0 isolated from Python codebase
+zaproxy/zaproxy,https://github.com/zaproxy/zaproxy,Dynamic Security Testing,Apache-2.0,80.0,C - Future enhancement,Recommended for authorized local staging DAST scans; not embedded in runtime
+scu-zjz/IMDLBenCo,https://github.com/scu-zjz/IMDLBenCo,Tampering Localization,Research / Academic,76.0,C - Future enhancement,Large checkpoint dependencies (~400MB TruFor); SafeHER honestly reports unavailable until weights provisioned
+AI4Bharat/IndicXlit,https://github.com/AI4Bharat/IndicXlit,Multilingual NLP,MIT,78.0,C - Future enhancement,Useful future upgrade for neural Romanized Kannada/Hindi transliteration; SafeHER already has MuRIL + deoffxlmr-mono-kannada
+dequelabs/axe-core,https://github.com/dequelabs/axe-core,Accessibility Testing,MPL-2.0,83.0,C - Future enhancement,Recommended for automated browser E2E accessibility audits
+abacusai/Smaug-AI-Image-Detector,https://huggingface.co/abacusai/Smaug-AI-Image-Detector,Commercial AIGI Alternative,Apache-2.0,81.0,C - Future enhancement,Commercial-friendly Apache-2.0 alternative to CC BY-NC 4.0 Effort-AIGI for paid SaaS deployment
+shivani1511/deepfake-image-detector-new-latest-v2,https://huggingface.co/shivani1511/deepfake-image-detector-new-latest-v2,Commercial Deepfake Alternative,MIT,79.0,C - Future enhancement,Commercial-friendly MIT ViT alternative to CC BY-NC 4.0 DeepfakeBench Xception

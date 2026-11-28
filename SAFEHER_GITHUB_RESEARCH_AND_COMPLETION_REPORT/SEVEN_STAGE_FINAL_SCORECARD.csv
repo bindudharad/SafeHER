@@ -1,0 +1,13 @@
+stage,capability,classification,score_pct,notes
+Stage 1,AES-256-GCM Envelope Encryption & Custody,Verified complete,100,Verified via test_stage1_encryption.py and test_crypto_vault.py
+Stage 1,Cloud KMS / HSM Provider,Blocked (external credentials),0,Stub in backend/security/key_provider.py; requires AWS/GCP KMS credentials
+Stage 2,C2PA Content Credentials Verification,Verified complete,100,Fixed reader.is_valid() bug; verified with c2pa-org/public-testfiles
+Stage 2,RetinaFace Facial Localization,Verified complete,100,Verified via test_stage2_evidence_analysis.py (MIT)
+Stage 3,Effort-AIGI & DeepfakeBench Xception,Verified complete (Non-Commercial),100,SHA-256 verified checkpoints; CC BY-NC 4.0 blocks commercial SaaS without replacement
+Stage 4,Multilingual Abuse NLP (en/hi/kn/code-mixed),Verified complete,100,MuRIL + toxic-bert + deoffxlmr-mono-kannada + 12-category context rules
+Stage 5,Evidence Graph & Normalized Timeline,Verified complete,100,Verified via test_stage5_forensics.py
+Stage 5,Forensic Metadata / Magic-Byte / Perceptual Hash,Verified complete,100,New metadata_service.py (filetype + ExifRead + ImageHash) verified
+Stage 5,Tampering Localization (IMDL),Blocked (missing ~400MB weights),0,Honest unavailable status; no fake heatmaps
+Stage 6,Survivor Safety Controls & Quick Exit,Verified complete,100,Verified via test_stage6_survivor_safety.py and emergency_drawer.test.tsx
+Stage 7,Auth / Rate Limiting / Security Headers / CI SBOM+Trivy+Scorecard,Verified complete,100,Verified via test_stage7_production_hardening.py; Trivy/Syft/Scorecard added to CI
+Stage 7,External ClamAV Daemon & SMS Gateway,Blocked (external infra/creds),0,Configured in docker-compose.prod.yml; local Windows dev uses heuristic fallback

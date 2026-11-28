@@ -1,0 +1,1514 @@
+--- Page 1 ---
+SafeHER
+TEAM WORK DISTRIBUTION, MODULE OWNERSHIP &
+IMPLEMENTATION RESPONSIBILITIES
+Project: SafeHER
+Full Title: AI-Powered Digital Abuse Intelligence & Evidence Response Platform
+Team Size: 3 Members
+Development Model: Parallel Development + Continuous Integration
+Architecture: React Frontend + FastAPI Backend + AI/ML Services + PostgreSQL
+Primary Goal: Develop a secure, intelligent, multilingual and globally scalable digital abuse
+response platform.
+1. TEAM ORGANIZATION
+The project will be divided into three primary engineering departments.
+Member Engineering Department Primary Ownership
+Member
+1 AI/ML Engineering AI Intelligence Center
+Member
+2
+Backend & Cybersecurity
+Engineering Backend, Evidence and Security Center
+Member
+3 Frontend & Product EngineeringUser Experience and Victim Response
+Center
+Each member is responsible for designing, implementing, testing, documenting and
+integrating their assigned modules.
+General Team Rules
+1. All three members work on the same SafeHER application.
+2. Each member has clearly defined module ownership.
+3. Members must not independently create separate applications.
+4. All modules must communicate through agreed API contracts.
+A
+RMARK WA
+ATERMARK WATERMA
+WATERMARK WATERMARK W
+RK WATERMARK WATERMARK WATERM
+RMARK WATERMARK WATERMARK WATERMARK W
+TERMARK WATERMARK WATERMARK WATERMARK WATERM
+WATERMARK WATERMARK WATERMARK WATERMARK WAT
+RK WATERMARK WATERMARK WATERMARK WATERMARK W
+MARK WATERMARK WATERMARK WATERMARK WATERMAR
+ERMARK WATERMARK WATERMARK WATERMARK WATERM
+WATERMARK WATERMARK WATERMARK WATERMARK WATE
+K WATERMARK WATERMARK WATERMARK WATERMARK W
+--- Page 2 ---
+5. No feature is considered complete until it passes its tests.
+6. Each member must document their implementation.
+7. All changes must be committed to GitHub.
+8. Integration must happen continuously, not only at the end.
+9. Sensitive evidence must never be exposed during development or demonstrations.
+10. All members share responsibility for final system quality.
+2. MEMBER 1 – AI/ML ENGINEER
+Department: AI Intelligence and Research
+Primary Responsibility: Develop the artificial intelligence capabilities that power SafeHER.
+Primary Ownership:
+Smart Deepfake Scanner.
+AI Threat Assessment.
+Media Intelligence Engine.
+AI Model Evaluation.
+AI Inference Integration.
+2.1 Technologies to Use
+Technology Purpose
+Python AI development
+PyTorch Deep learning
+Hugging Face TransformersPretrained models
+OpenCV Image and video processing
+Pillow Image processing
+NumPy Numerical operations
+Scikit-learn Classification and evaluation
+FastAPI AI service integration
+A
+RMARK WA
+ATERMARK WATERMA
+WATERMARK WATERMARK W
+RK WATERMARK WATERMARK WATERM
+RMARK WATERMARK WATERMARK WATERMARK W
+TERMARK WATERMARK WATERMARK WATERMARK WATERM
+WATERMARK WATERMARK WATERMARK WATERMARK WAT
+RK WATERMARK WATERMARK WATERMARK WATERMARK W
+MARK WATERMARK WATERMARK WATERMARK WATERMAR
+ERMARK WATERMARK WATERMARK WATERMARK WATERM
+WATERMARK WATERMARK WATERMARK WATERMARK WATE
+K WATERMARK WATERMARK WATERMARK WATERMARK W
+--- Page 3 ---
+Technology Purpose
+Gemini or suitable LLMStructured language assistance
+Exact model selection must happen after evaluating model performance, licensing,
+computational requirements and dataset availability.
+2.2 Module A – Smart Deepfake Scanner
+Objective
+Develop an AI-powered system that analyzes uploaded suspicious images and videos for
+potential manipulation indicators.
+Implementation Tasks
+Task 1: Research and model selection
+Study existing deepfake detection approaches.
+Examine FaceForensics++ and DFDC.
+Identify suitable pretrained models.
+Verify model licenses.
+Compare performance and computational requirements.
+Select a model for the initial implementation.
+Task 2: Image analysis
+Accept validated image input.
+Preprocess the image.
+Run the selected model.
+Extract model predictions.
+Calculate confidence information.
+Generate a structured analysis response.
+Task 3: Face manipulation analysis
+Evaluate whether a suitable face manipulation detector can be integrated.
+Support images containing relevant facial content.
+Handle images where no face is detected.
+Avoid assuming every suspicious image contains a manipulated face.
+Task 4: Video analysis
+Accept validated video input.
+A
+RMARK WA
+ATERMARK WATERMA
+WATERMARK WATERMARK W
+RK WATERMARK WATERMARK WATERM
+RMARK WATERMARK WATERMARK WATERMARK W
+TERMARK WATERMARK WATERMARK WATERMARK WATERM
+WATERMARK WATERMARK WATERMARK WATERMARK WAT
+RK WATERMARK WATERMARK WATERMARK WATERMARK W
+MARK WATERMARK WATERMARK WATERMARK WATERMAR
+ERMARK WATERMARK WATERMARK WATERMARK WATERM
+WATERMARK WATERMARK WATERMARK WATERMARK WATE
+K WATERMARK WATERMARK WATERMARK WATERMARK W
+--- Page 4 ---
+Extract representative frames.
+Run frame-level analysis.
+Aggregate findings using a documented method.
+Identify suspicious temporal inconsistencies where supported.
+Return an overall report with limitations.
+Task 5: Analysis report The output should include:
+Analysis ID.
+Evidence ID.
+File type.
+Model name.
+Model version.
+Analysis timestamp.
+Findings.
+Confidence information.
+Processing status.
+Model limitations.
+Recommended next action.
+Expected Implementation Structure
+ai_engine/
+│ 
+├ ─ ─  deepfake/
+│    ├ ─ ─  image_detector.py
+│    ├ ─ ─  face_analyzer.py
+│    ├ ─ ─  video_analyzer.py
+│    ├ ─ ─  preprocessing.py
+│    └ ─ ─  report_generator.py
+│ 
+├ ─ ─  models/
+│    ├ ─ ─  model_loader.py
+│    └ ─ ─  model_config.py
+│ 
+└ ─ ─  tests/
+    ├ ─ ─  test_image_detector.py
+    ├ ─ ─  test_video_analyzer.py
+    └ ─ ─  test_preprocessing.py
+Definition of Done
+Image analysis works.
+Unsupported inputs are handled safely.
+Video analysis prototype works if included in the agreed scope.
+A
+RMARK WA
+ATERMARK WATERMA
+WATERMARK WATERMARK W
+RK WATERMARK WATERMARK WATERM
+RMARK WATERMARK WATERMARK WATERMARK W
+TERMARK WATERMARK WATERMARK WATERMARK WATERM
+WATERMARK WATERMARK WATERMARK WATERMARK WAT
+RK WATERMARK WATERMARK WATERMARK WATERMARK W
+MARK WATERMARK WATERMARK WATERMARK WATERMAR
+ERMARK WATERMARK WATERMARK WATERMARK WATERM
+WATERMARK WATERMARK WATERMARK WATERMARK WATE
+K WATERMARK WATERMARK WATERMARK WATERMARK W
+--- Page 5 ---
+Model versions are recorded.
+Confidence and limitations are displayed.
+Evaluation metrics are documented.
+AI findings can be retrieved by the backend.
+2.3 Module B – AI Threat Assessment
+Objective
+Analyze incident-related messages and structured incident details to identify possible threats,
+harassment and blackmail indicators.
+Implementation Tasks
+1. Research suitable text classification models.
+2. Implement threatening-message analysis.
+3. Implement blackmail and extortion classification.
+4. Implement harassment and toxicity classification.
+5. Combine model findings with structured incident information.
+6. Develop transparent urgency-assessment rules.
+7. Generate an explanation for the assessment.
+8. Return recommended next steps.
+Threat Assessment Categories
+Critical.
+High.
+Moderate.
+Low.
+Uncertain.
+Input
+{
+  "message": "Example simulated threatening message",
+  "incident_category": "blackmail",
+  "public_circulation": true,
+  "repeated_harassment": true,
+  "immediate_danger_reported": false
+}
+A
+RMARK WA
+ATERMARK WATERMA
+WATERMARK WATERMARK W
+RK WATERMARK WATERMARK WATERM
+RMARK WATERMARK WATERMARK WATERMARK W
+TERMARK WATERMARK WATERMARK WATERMARK WATERM
+WATERMARK WATERMARK WATERMARK WATERMARK WAT
+RK WATERMARK WATERMARK WATERMARK WATERMARK W
+MARK WATERMARK WATERMARK WATERMARK WATERMAR
+ERMARK WATERMARK WATERMARK WATERMARK WATERM
+WATERMARK WATERMARK WATERMARK WATERMARK WATE
+K WATERMARK WATERMARK WATERMARK WATERMARK W
+--- Page 6 ---
+Expected Output
+{
+  "assessment_id": "TA-001",
+  "urgency": "HIGH",
+  "indicators": [
+    "Possible blackmail",
+    "Reported public circulation"
+  ],
+  "explanation": "The user reported blackmail and public circulation.",
+  "confidence": null,
+  "recommended_action": "Consult appropriate official reporting resources."
+}
+The above is an illustrative output, not a real assessment.
+The assessment must not determine legal guilt or replace emergency assistance.
+2.4 Module C – AI Model Evaluation
+This is extremely important for hackathon judging.
+The member must:
+Prepare a separate test dataset.
+Test genuine and manipulated media.
+Evaluate false positives.
+Evaluate false negatives.
+Test compressed and resized media.
+Compare different model versions.
+Measure inference time.
+Record model limitations.
+Required Evaluation Metrics
+Precision.
+Recall.
+F1-score.
+ROC-AUC.
+False-positive rate.
+False-negative rate.
+Inference time.
+A
+RMARK WA
+ATERMARK WATERMA
+WATERMARK WATERMARK W
+RK WATERMARK WATERMARK WATERM
+RMARK WATERMARK WATERMARK WATERMARK W
+TERMARK WATERMARK WATERMARK WATERMARK WATERM
+WATERMARK WATERMARK WATERMARK WATERMARK WAT
+RK WATERMARK WATERMARK WATERMARK WATERMARK W
+MARK WATERMARK WATERMARK WATERMARK WATERMAR
+ERMARK WATERMARK WATERMARK WATERMARK WATERM
+WATERMARK WATERMARK WATERMARK WATERMARK WATE
+K WATERMARK WATERMARK WATERMARK WATERMARK W
+--- Page 7 ---
+No performance numbers should be invented or copied from unrelated benchmark results.
+2.5 Member 1 – Integration Responsibilities
+Member 1 must provide:
+1. AI inference functions or service endpoints.
+2. Model configuration.
+3. Input validation requirements.
+4. Structured JSON outputs.
+5. Model version information.
+6. Error responses.
+7. AI evaluation reports.
+8. API documentation.
+Handoff to Member 2
+Provide the backend engineer with:
+Input schemas.
+Output schemas.
+Model initialization instructions.
+Processing requirements.
+Model dependencies.
+Error handling details.
+Handoff to Member 3
+Provide the frontend engineer with:
+Analysis response structure.
+Result categories.
+Confidence-display rules.
+Processing states.
+Error messages.
+Explanation text.
+3. MEMBER 2 – BACKEND, DATABASE &
+CYBERSECURITY ENGINEER
+A
+RMARK WA
+ATERMARK WATERMA
+WATERMARK WATERMARK W
+RK WATERMARK WATERMARK WATERM
+RMARK WATERMARK WATERMARK WATERMARK W
+TERMARK WATERMARK WATERMARK WATERMARK WATERM
+WATERMARK WATERMARK WATERMARK WATERMARK WAT
+RK WATERMARK WATERMARK WATERMARK WATERMARK W
+MARK WATERMARK WATERMARK WATERMARK WATERMAR
+ERMARK WATERMARK WATERMARK WATERMARK WATERM
+WATERMARK WATERMARK WATERMARK WATERMARK WATE
+K WATERMARK WATERMARK WATERMARK WATERMARK W
+--- Page 8 ---
+Department: Backend Infrastructure and Digital Evidence
+Security
+Primary Responsibility: Build the secure backend infrastructure, evidence-management
+system and database powering SafeHER.
+Primary Ownership:
+Digital Evidence Vault.
+Re-upload and Duplicate Detection.
+Privacy and Consent Protection.
+Case Tracking Backend.
+Database Management.
+API Architecture.
+Backend Security.
+3.1 Technologies to Use
+Technology Purpose
+Python Backend development
+FastAPI REST API
+PostgreSQL Database
+SQLAlchemy ORM
+Pydantic Validation
+Alembic Database migrations
+hashlib SHA-256
+ImageHash Perceptual duplicate detection
+S3-compatible storage Private file storage
+Redis Background processing, if needed
+Docker Deployment
+A
+RMARK WA
+ATERMARK WATERMA
+WATERMARK WATERMARK W
+RK WATERMARK WATERMARK WATERM
+RMARK WATERMARK WATERMARK WATERMARK W
+TERMARK WATERMARK WATERMARK WATERMARK WATERM
+WATERMARK WATERMARK WATERMARK WATERMARK WAT
+RK WATERMARK WATERMARK WATERMARK WATERMARK W
+MARK WATERMARK WATERMARK WATERMARK WATERMAR
+ERMARK WATERMARK WATERMARK WATERMARK WATERM
+WATERMARK WATERMARK WATERMARK WATERMARK WATE
+K WATERMARK WATERMARK WATERMARK WATERMARK W
+--- Page 9 ---
+3.2 Module A – Digital Evidence Vault
+Objective
+Build a secure evidence-preservation system that stores incident-related digital files and their
+integrity information.
+Implementation Tasks
+Task 1: Evidence upload
+Accept supported image, video and document formats.
+Validate file signatures.
+Apply file-size restrictions.
+Generate unique internal filenames.
+Reject unsupported or suspicious files.
+Store files in private storage.
+Task 2: SHA-256 fingerprinting
+Read the original file bytes.
+Calculate SHA-256.
+Store the complete hash.
+Associate the hash with the evidence ID.
+Verify file integrity during retrieval.
+Task 3: Metadata management Store:
+Evidence ID.
+Incident ID.
+Original filename.
+File type.
+File size.
+Upload timestamp.
+SHA-256 hash.
+Storage reference.
+Metadata.
+Retention status.
+Task 4: Evidence management
+List incident evidence.
+Retrieve authorized evidence.
+Verify file integrity.
+A
+RMARK WA
+ATERMARK WATERMA
+WATERMARK WATERMARK W
+RK WATERMARK WATERMARK WATERM
+RMARK WATERMARK WATERMARK WATERMARK W
+TERMARK WATERMARK WATERMARK WATERMARK WATERM
+WATERMARK WATERMARK WATERMARK WATERMARK WAT
+RK WATERMARK WATERMARK WATERMARK WATERMARK W
+MARK WATERMARK WATERMARK WATERMARK WATERMAR
+ERMARK WATERMARK WATERMARK WATERMARK WATERM
+WATERMARK WATERMARK WATERMARK WATERMARK WATE
+K WATERMARK WATERMARK WATERMARK WATERMARK W
+--- Page 10 ---
+Export evidence securely.
+Record access history.
+Implement deletion according to retention rules.
+Expected Implementation Structure
+backend/
+│ 
+├ ─ ─  app/
+│    ├ ─ ─  main.py
+│    │ 
+│    ├ ─ ─  api/
+│    │    ├ ─ ─  evidence_routes.py
+│    │    ├ ─ ─  incident_routes.py
+│    │    ├ ─ ─  auth_routes.py
+│    │    └ ─ ─  case_routes.py
+│    │ 
+│    ├ ─ ─  services/
+│    │    ├ ─ ─  evidence_service.py
+│    │    ├ ─ ─  hash_service.py
+│    │    ├ ─ ─  metadata_service.py
+│    │    └ ─ ─  storage_service.py
+│    │ 
+│    ├ ─ ─  models/
+│    │    ├ ─ ─  user.py
+│    │    ├ ─ ─  incident.py
+│    │    ├ ─ ─  evidence.py
+│    │    └ ─ ─  case_activity.py
+│    │ 
+│    ├ ─ ─  schemas/
+│    │    ├ ─ ─  evidence_schema.py
+│    │    └ ─ ─  incident_schema.py
+│    │ 
+│    └ ─ ─  security/
+│        ├ ─ ─  authentication.py
+│        ├ ─ ─  authorization.py
+│        └ ─ ─  consent.py
+│ 
+└ ─ ─  tests/
+    ├ ─ ─  test_evidence.py
+    ├ ─ ─  test_hash.py
+    ├ ─ ─  test_auth.py
+    └ ─ ─  test_incidents.py
+Definition of Done
+Evidence uploads work.
+Original files are preserved.
+A
+RMARK WA
+ATERMARK WATERMA
+WATERMARK WATERMARK W
+RK WATERMARK WATERMARK WATERM
+RMARK WATERMARK WATERMARK WATERMARK W
+TERMARK WATERMARK WATERMARK WATERMARK WATERM
+WATERMARK WATERMARK WATERMARK WATERMARK WAT
+RK WATERMARK WATERMARK WATERMARK WATERMARK W
+MARK WATERMARK WATERMARK WATERMARK WATERMAR
+ERMARK WATERMARK WATERMARK WATERMARK WATERM
+WATERMARK WATERMARK WATERMARK WATERMARK WATE
+K WATERMARK WATERMARK WATERMARK WATERMARK W
+--- Page 11 ---
+SHA-256 is correctly generated.
+Integrity verification works.
+Unauthorized users cannot access evidence.
+Metadata is stored correctly.
+File deletion follows retention requirements.
+Tests pass.
+3.3 Module B – Re-upload and Duplicate Detection
+Objective
+Identify exact and visually similar files in a user's authorized evidence collection.
+Implementation Tasks
+Exact matching
+Calculate SHA-256.
+Compare hashes.
+Return exact matches.
+Visual matching
+Generate perceptual hashes.
+Compare hash distances.
+Identify potential visual duplicates.
+Apply configurable similarity thresholds.
+Ask the user to confirm uncertain matches.
+Advanced video matching
+Extract representative frames.
+Calculate frame fingerprints.
+Compare frame similarity.
+Expected Output
+{
+  "evidence_id": "EV-001",
+  "duplicate_found": true,
+  "match_type": "PERCEPTUAL",
+  "similarity": 0.94,
+  "related_evidence_id": "EV-002",
+A
+RMARK WA
+ATERMARK WATERMA
+WATERMARK WATERMARK W
+RK WATERMARK WATERMARK WATERM
+RMARK WATERMARK WATERMARK WATERMARK W
+TERMARK WATERMARK WATERMARK WATERMARK WATERM
+WATERMARK WATERMARK WATERMARK WATERMARK WAT
+RK WATERMARK WATERMARK WATERMARK WATERMARK W
+MARK WATERMARK WATERMARK WATERMARK WATERMAR
+ERMARK WATERMARK WATERMARK WATERMARK WATERM
+WATERMARK WATERMARK WATERMARK WATERMARK WATE
+K WATERMARK WATERMARK WATERMARK WATERMARK W
+--- Page 12 ---
+  "requires_user_confirmation": true
+}
+This is an illustrative response.
+The system must never automatically merge or delete evidence based only on visual
+similarity.
+3.4 Module C – Privacy and Consent Protection
+Objective
+Protect sensitive victim information across the entire application.
+Implementation Tasks
+Authentication
+Secure registration.
+Login.
+Password hashing.
+Session management.
+Logout.
+Account recovery where implemented.
+Authorization
+User-level data isolation.
+Access-control checks.
+Protected API endpoints.
+Restricted evidence downloads.
+Consent
+Store consent version.
+Record purpose.
+Record consent timestamp.
+Record withdrawal.
+Respect processing restrictions.
+Security
+HTTPS.
+A
+RMARK WA
+ATERMARK WATERMA
+WATERMARK WATERMARK W
+RK WATERMARK WATERMARK WATERM
+RMARK WATERMARK WATERMARK WATERMARK W
+TERMARK WATERMARK WATERMARK WATERMARK WATERM
+WATERMARK WATERMARK WATERMARK WATERMARK WAT
+RK WATERMARK WATERMARK WATERMARK WATERMARK W
+MARK WATERMARK WATERMARK WATERMARK WATERMAR
+ERMARK WATERMARK WATERMARK WATERMARK WATERM
+WATERMARK WATERMARK WATERMARK WATERMARK WATE
+K WATERMARK WATERMARK WATERMARK WATERMARK W
+--- Page 13 ---
+Encryption at rest.
+Private storage.
+Secure key management.
+Access logging.
+Rate limiting.
+Secure deletion.
+Special handling must prevent prohibited child-abuse material from entering ordinary upload
+and processing workflows.
+Definition of Done
+Authentication works.
+Users cannot access another user's private evidence.
+Consent records are retained.
+Sensitive data does not appear in ordinary logs.
+Access events are recorded.
+Deletion workflows are tested.
+3.5 Module D – Case Tracking Backend
+Objective
+Provide APIs to create and manage incident cases.
+Implementation Tasks
+Generate unique case IDs.
+Create incidents.
+Associate evidence.
+Associate AI analysis reports.
+Associate complaints.
+Store submission references.
+Maintain status history.
+Record follow-up activities.
+Support authorized status updates.
+Case Statuses
+1. Draft.
+2. Evidence collected.
+A
+RMARK WA
+ATERMARK WATERMA
+WATERMARK WATERMARK W
+RK WATERMARK WATERMARK WATERM
+RMARK WATERMARK WATERMARK WATERMARK W
+TERMARK WATERMARK WATERMARK WATERMARK WATERM
+WATERMARK WATERMARK WATERMARK WATERMARK WAT
+RK WATERMARK WATERMARK WATERMARK WATERMARK W
+MARK WATERMARK WATERMARK WATERMARK WATERMAR
+ERMARK WATERMARK WATERMARK WATERMARK WATERM
+WATERMARK WATERMARK WATERMARK WATERMARK WATE
+K WATERMARK WATERMARK WATERMARK WATERMARK W
+--- Page 14 ---
+3. Analysis completed.
+4. Complaint prepared.
+5. Submitted.
+6. Awaiting response.
+7. Follow-up required.
+8. Resolved.
+9. Closed.
+Definition of Done
+Incident CRUD APIs work.
+Case history is preserved.
+Evidence associations work.
+Reporting references can be stored.
+User-entered and externally verified statuses are distinguished.
+3.6 Module E – Backend Integration
+Member 2 is responsible for the common backend interface connecting all modules.
+Integration with Member 1
+Receive AI analysis requests.
+Provide validated evidence or permitted file references.
+Store model results.
+Store model versions.
+Associate reports with incidents.
+Handle processing failures.
+Integration with Member 3
+Provide API documentation.
+Support frontend authentication.
+Return predictable responses.
+Implement pagination.
+Provide dashboard endpoints.
+Support complaint and reporting data.
+Required Deliverables
+1. Working FastAPI backend.
+A
+RMARK WA
+ATERMARK WATERMA
+WATERMARK WATERMARK W
+RK WATERMARK WATERMARK WATERM
+RMARK WATERMARK WATERMARK WATERMARK W
+TERMARK WATERMARK WATERMARK WATERMARK WATERM
+WATERMARK WATERMARK WATERMARK WATERMARK WAT
+RK WATERMARK WATERMARK WATERMARK WATERMARK W
+MARK WATERMARK WATERMARK WATERMARK WATERMAR
+ERMARK WATERMARK WATERMARK WATERMARK WATERM
+WATERMARK WATERMARK WATERMARK WATERMARK WATE
+K WATERMARK WATERMARK WATERMARK WATERMARK W
+--- Page 15 ---
+2. PostgreSQL database.
+3. Database schema and migrations.
+4. Evidence Vault.
+5. SHA-256 service.
+6. Duplicate detection service.
+7. Authentication and authorization.
+8. Case tracking APIs.
+9. API documentation.
+10. Backend test report.
+11. Security test report.
+4. MEMBER 3 – FRONTEND, PRODUCT &
+VICTIM EXPERIENCE ENGINEER
+Department: User Experience and Victim Response
+Primary Responsibility: Develop the complete SafeHER user interface and connect all
+backend and AI capabilities into a simple user experience.
+Primary Ownership:
+Main frontend application.
+AI Complaint Generator Interface.
+Multi-Platform Reporting Assistant.
+Multilingual Victim Support Interface.
+Case Insights Dashboard.
+User-facing Case Tracking.
+Accessibility and responsive design.
+4.1 Technologies to Use
+Technology Purpose
+React Frontend framework
+TypeScript Type safety
+Tailwind CSS Styling
+A
+RMARK WA
+ATERMARK WATERMA
+WATERMARK WATERMARK W
+RK WATERMARK WATERMARK WATERM
+RMARK WATERMARK WATERMARK WATERMARK W
+TERMARK WATERMARK WATERMARK WATERMARK WATERM
+WATERMARK WATERMARK WATERMARK WATERMARK WAT
+RK WATERMARK WATERMARK WATERMARK WATERMARK W
+MARK WATERMARK WATERMARK WATERMARK WATERMAR
+ERMARK WATERMARK WATERMARK WATERMARK WATERM
+WATERMARK WATERMARK WATERMARK WATERMARK WATE
+K WATERMARK WATERMARK WATERMARK WATERMARK W
+--- Page 16 ---
+Technology Purpose
+React Router Navigation
+Axios API communication
+Recharts Dashboard visualizations
+React Hook Form Form management
+Zod Input validation
+4.2 Module A – Complete Frontend Application
+Objective
+Create a professional, accessible and responsive application for people seeking digital abuse
+assistance.
+Required Screens
+1. Landing page.
+2. Login page.
+3. Registration page.
+4. Language selection.
+5. Main dashboard.
+6. New incident form.
+7. Deepfake scanner.
+8. Analysis results.
+9. Digital Evidence Vault.
+10. Threat assessment results.
+11. Complaint generator.
+12. Reporting assistant.
+13. Multilingual support assistant.
+14. Case tracking.
+15. Case insights dashboard.
+16. Privacy and consent settings.
+Design Requirements
+Charcoal background.
+Slate surfaces.
+A
+RMARK WA
+ATERMARK WATERMA
+WATERMARK WATERMARK W
+RK WATERMARK WATERMARK WATERM
+RMARK WATERMARK WATERMARK WATERMARK W
+TERMARK WATERMARK WATERMARK WATERMARK WATERM
+WATERMARK WATERMARK WATERMARK WATERMARK WAT
+RK WATERMARK WATERMARK WATERMARK WATERMARK W
+MARK WATERMARK WATERMARK WATERMARK WATERMAR
+ERMARK WATERMARK WATERMARK WATERMARK WATERM
+WATERMARK WATERMARK WATERMARK WATERMARK WATE
+K WATERMARK WATERMARK WATERMARK WATERMARK W
+--- Page 17 ---
+Electric blue accents.
+Selective glassmorphism.
+Accessible typography.
+Responsive layouts.
+Consistent navigation.
+Clear error messages.
+Clear consent prompts.
+Minimal unnecessary animations.
+Definition of Done
+Every screen is connected to the relevant functionality.
+Responsive design works.
+Forms validate inputs.
+Loading and error states are handled.
+Navigation is consistent.
+Accessibility is tested.
+4.3 Module B – AI Complaint Generator Interface
+Objective
+Create a user-friendly workflow for preparing an evidence-linked complaint.
+Implementation Tasks
+1. Collect incident details.
+2. Display associated evidence.
+3. Display relevant AI analysis findings.
+4. Request missing information.
+5. Call the complaint-generation API.
+6. Display generated complaint.
+7. Allow editing.
+8. Allow language selection.
+9. Provide a review screen.
+10. Allow PDF export.
+Important UI Rule
+The user must approve the complaint before export.
+A
+RMARK WA
+ATERMARK WATERMA
+WATERMARK WATERMARK W
+RK WATERMARK WATERMARK WATERM
+RMARK WATERMARK WATERMARK WATERMARK W
+TERMARK WATERMARK WATERMARK WATERMARK WATERM
+WATERMARK WATERMARK WATERMARK WATERMARK WAT
+RK WATERMARK WATERMARK WATERMARK WATERMARK W
+MARK WATERMARK WATERMARK WATERMARK WATERMAR
+ERMARK WATERMARK WATERMARK WATERMARK WATERM
+WATERMARK WATERMARK WATERMARK WATERMARK WATE
+K WATERMARK WATERMARK WATERMARK WATERMARK W
+--- Page 18 ---
+AI-generated content must distinguish victim statements from model findings.
+4.4 Module C – Multi-Platform Reporting Assistant
+Objective
+Help users navigate official reporting channels.
+Implementation Tasks
+Build platform selection.
+Build incident category selection.
+Display verified official reporting instructions.
+Display official links.
+Explain information to prepare.
+Allow users to record submission references.
+Connect reporting records with cases.
+Initial Platform Support
+Instagram.
+Facebook.
+YouTube.
+WhatsApp.
+Indian National Cyber Crime Reporting Portal.
+Do not display fake submission confirmations or claim automatic filing.
+4.5 Module D – Multilingual Victim Support Assistant
+Objective
+Make the application accessible in multiple languages.
+Initial Languages
+English.
+Kannada.
+Hindi.
+A
+RMARK WA
+ATERMARK WATERMA
+WATERMARK WATERMARK W
+RK WATERMARK WATERMARK WATERM
+RMARK WATERMARK WATERMARK WATERMARK W
+TERMARK WATERMARK WATERMARK WATERMARK WATERM
+WATERMARK WATERMARK WATERMARK WATERMARK WAT
+RK WATERMARK WATERMARK WATERMARK WATERMARK W
+MARK WATERMARK WATERMARK WATERMARK WATERMAR
+ERMARK WATERMARK WATERMARK WATERMARK WATERM
+WATERMARK WATERMARK WATERMARK WATERMARK WATE
+K WATERMARK WATERMARK WATERMARK WATERMARK W
+--- Page 19 ---
+Implementation Tasks
+Language selection.
+Interface translation.
+Translation of incident descriptions.
+Complaint translation.
+Reporting guidance translation.
+Simple-language explanations.
+AI assistance integration.
+All important translated complaint content must be reviewable before export.
+4.6 Module E – Case Insights and Response Dashboard
+Objective
+Display the incident status and response progress in one place.
+Dashboard Elements
+Total cases.
+Active cases.
+Resolved cases.
+Evidence count.
+Analysis count.
+Complaint status.
+Reporting progress.
+Pending follow-ups.
+Evidence completeness.
+Visualization Requirements
+Case status charts.
+Incident timeline.
+Evidence progress.
+Reporting progress.
+Follow-up reminders.
+Definition of Done
+Dashboard uses actual backend data.
+Charts update with case information.
+A
+RMARK WA
+ATERMARK WATERMA
+WATERMARK WATERMARK W
+RK WATERMARK WATERMARK WATERM
+RMARK WATERMARK WATERMARK WATERMARK W
+TERMARK WATERMARK WATERMARK WATERMARK WATERM
+WATERMARK WATERMARK WATERMARK WATERMARK WAT
+RK WATERMARK WATERMARK WATERMARK WATERMARK W
+MARK WATERMARK WATERMARK WATERMARK WATERMAR
+ERMARK WATERMARK WATERMARK WATERMARK WATERM
+WATERMARK WATERMARK WATERMARK WATERMARK WATE
+K WATERMARK WATERMARK WATERMARK WATERMARK W
+--- Page 20 ---
+No hardcoded statistics.
+Empty states are handled.
+Private information is displayed only to authorized users.
+4.7 Member 3 – Integration Responsibilities
+Integration with Member 1
+Display AI analysis progress.
+Display AI findings.
+Display confidence information.
+Display limitations.
+Display threat assessment explanations.
+Handle AI errors.
+Integration with Member 2
+Connect authentication.
+Connect incident creation.
+Connect evidence upload.
+Retrieve evidence.
+Retrieve case information.
+Connect complaint generation.
+Connect reporting records.
+Retrieve dashboard data.
+Required Deliverables
+1. Complete responsive frontend.
+2. All ten module interfaces.
+3. Complaint generation interface.
+4. Reporting assistant.
+5. Multilingual experience.
+6. Case dashboard.
+7. Frontend integration.
+8. UI test report.
+9. User workflow documentation.
+A
+RMARK WA
+ATERMARK WATERMA
+WATERMARK WATERMARK W
+RK WATERMARK WATERMARK WATERM
+RMARK WATERMARK WATERMARK WATERMARK W
+TERMARK WATERMARK WATERMARK WATERMARK WATERM
+WATERMARK WATERMARK WATERMARK WATERMARK WAT
+RK WATERMARK WATERMARK WATERMARK WATERMARK W
+MARK WATERMARK WATERMARK WATERMARK WATERMAR
+ERMARK WATERMARK WATERMARK WATERMARK WATERM
+WATERMARK WATERMARK WATERMARK WATERMARK WATE
+K WATERMARK WATERMARK WATERMARK WATERMARK W
+--- Page 21 ---
+5. MODULE OWNERSHIP MATRIX
+Component Primary ownerIntegration support
+Smart Deepfake ScannerMember 1 Members 2 and 3
+Digital Evidence Vault Member 2 Members 1 and 3
+AI Threat Assessment Member 1 Members 2 and 3
+AI Complaint Generator Member 3 Members 1 and 2
+Multi-Platform Reporting Member 3 Member 2
+Case Tracking Member 2 Member 3
+Duplicate Detection Member 2 Member 3
+Multilingual Support Member 3 Member 1
+Privacy & Consent Member 2 Member 3
+Case Insights Dashboard Member 3 Member 2
+Shared Ownership
+The following tasks belong to all three members:
+ZIP project audit.
+Architecture review.
+GitHub management.
+End-to-end integration.
+Security review.
+Testing.
+Bug fixing.
+Deployment.
+Hackathon presentation.
+Final demonstration.
+A
+RMARK WA
+ATERMARK WATERMA
+WATERMARK WATERMARK W
+RK WATERMARK WATERMARK WATERM
+RMARK WATERMARK WATERMARK WATERMARK W
+TERMARK WATERMARK WATERMARK WATERMARK WATERM
+WATERMARK WATERMARK WATERMARK WATERMARK WAT
+RK WATERMARK WATERMARK WATERMARK WATERMARK W
+MARK WATERMARK WATERMARK WATERMARK WATERMAR
+ERMARK WATERMARK WATERMARK WATERMARK WATERM
+WATERMARK WATERMARK WATERMARK WATERMARK WATE
+K WATERMARK WATERMARK WATERMARK WATERMARK W
+--- Page 22 ---
+6. COMMON INTEGRATION ARCHITECTURE
+The members must develop against a shared architecture.
+                   SafeHER USER
+                        |
+                        v
+               REACT + TYPESCRIPT
+                  MEMBER 3
+                        |
+                        v
+                 FASTAPI BACKEND
+                  MEMBER 2
+                        |
+         +--------------+---------------+
+         |              |               |
+         v              v               v
+    AI SERVICE      EVIDENCE          DATABASE
+    MEMBER 1        SERVICE           MEMBER 2
+         |              |               |
+         v              v               v
+    DEEPFAKE        SHA-256           POSTGRESQL
+    DETECTION       VAULT
+         |
+         v
+    THREAT AI
+         |
+         +---------------+
+                         |
+                         v
+                 RESPONSE SERVICES
+                         |
+              +----------+----------+
+              |                     |
+              v                     v
+        COMPLAINT SERVICE     CASE MANAGEMENT
+             MEMBER 3          MEMBER 2
+              |
+              v
+          PDF EXPORT
+The actual AI inference may run inside the backend process or as a separate internal service.
+We should select the simplest secure deployment model after the ZIP audit.
+A
+RMARK WA
+ATERMARK WATERMA
+WATERMARK WATERMARK W
+RK WATERMARK WATERMARK WATERM
+RMARK WATERMARK WATERMARK WATERMARK W
+TERMARK WATERMARK WATERMARK WATERMARK WATERM
+WATERMARK WATERMARK WATERMARK WATERMARK WAT
+RK WATERMARK WATERMARK WATERMARK WATERMARK W
+MARK WATERMARK WATERMARK WATERMARK WATERMAR
+ERMARK WATERMARK WATERMARK WATERMARK WATERM
+WATERMARK WATERMARK WATERMARK WATERMARK WATE
+K WATERMARK WATERMARK WATERMARK WATERMARK W
+--- Page 23 ---
+7. API CONTRACT AND HANDOFF
+REQUIREMENTS
+All members must agree on API inputs and outputs before integration.
+Member 1 →  Member 2
+AI inference interfaces:
+POST /internal/ai/image-analysis
+POST /internal/ai/video-analysis
+POST /internal/ai/threat-analysis
+POST /internal/ai/incident-assessment
+Expected output:
+{
+  "analysis_id": "AN-001",
+  "status": "completed",
+  "model_name": "selected-model",
+  "model_version": "1.0",
+  "findings": [],
+  "confidence": null,
+  "limitations": []
+}
+These are proposed contracts, not existing endpoints.
+Member 2 →  Member 3
+Backend interfaces:
+POST   /api/v1/incidents
+GET    /api/v1/incidents
+GET    /api/v1/incidents/{id}
+POST   /api/v1/incidents/{id}/evidence
+GET    /api/v1/incidents/{id}/evidence
+GET    /api/v1/evidence/{id}/integrity
+POST   /api/v1/incidents/{id}/duplicates/check
+A
+RMARK WA
+ATERMARK WATERMA
+WATERMARK WATERMARK W
+RK WATERMARK WATERMARK WATERM
+RMARK WATERMARK WATERMARK WATERMARK W
+TERMARK WATERMARK WATERMARK WATERMARK WATERM
+WATERMARK WATERMARK WATERMARK WATERMARK WAT
+RK WATERMARK WATERMARK WATERMARK WATERMARK W
+MARK WATERMARK WATERMARK WATERMARK WATERMAR
+ERMARK WATERMARK WATERMARK WATERMARK WATERM
+WATERMARK WATERMARK WATERMARK WATERMARK WATE
+K WATERMARK WATERMARK WATERMARK WATERMARK W
+--- Page 24 ---
+GET    /api/v1/incidents/{id}/timeline
+POST   /api/v1/incidents/{id}/reporting-records
+GET    /api/v1/dashboard/summary
+Member 3 →  Member 2 and Member 1
+Frontend requirements:
+Stable request payloads.
+Authentication tokens or secure session handling.
+Loading indicators.
+Error states.
+Form validation.
+User confirmation.
+Structured result display.
+Complaint Generation Integration
+Member 3 owns the complaint experience and document workflow.
+Member 1 may provide the LLM integration if it is assigned to the AI service.
+Member 2 provides the authorized incident and evidence data.
+The generated document must be editable and must not invent facts.
+8. SHARED DEVELOPMENT ROADMAP
+Development will take place through eight milestones.
+MILESTONE 0 – EXISTING ZIP AUDIT
+ALL MEMBERS
+Tasks:
+Inspect the ZIP.
+Identify existing frontend.
+Identify existing backend.
+A
+RMARK WA
+ATERMARK WATERMA
+WATERMARK WATERMARK W
+RK WATERMARK WATERMARK WATERM
+RMARK WATERMARK WATERMARK WATERMARK W
+TERMARK WATERMARK WATERMARK WATERMARK WATERM
+WATERMARK WATERMARK WATERMARK WATERMARK WAT
+RK WATERMARK WATERMARK WATERMARK WATERMARK W
+MARK WATERMARK WATERMARK WATERMARK WATERMAR
+ERMARK WATERMARK WATERMARK WATERMARK WATERM
+WATERMARK WATERMARK WATERMARK WATERMARK WATE
+K WATERMARK WATERMARK WATERMARK WATERMARK W
+--- Page 25 ---
+Identify current AI models.
+Identify database.
+Run the existing application.
+Run tests.
+Identify reusable code.
+Identify missing modules.
+Deliverable: Shared codebase audit.
+No unnecessary project rewrite.
+MILESTONE 1 – ARCHITECTURE AND FOUNDATION
+Member 1:
+Model research.
+AI service structure.
+Dataset research.
+Member 2:
+Database architecture.
+FastAPI setup.
+Authentication foundation.
+Member 3:
+Frontend structure.
+Design system.
+Navigation.
+Deliverable: Connected application foundation.
+MILESTONE 2 – EVIDENCE MANAGEMENT
+Member 1:
+Prepare analysis integration interfaces.
+Member 2:
+Evidence Vault.
+SHA-256.
+Metadata.
+Storage security.
+A
+RMARK WA
+ATERMARK WATERMA
+WATERMARK WATERMARK W
+RK WATERMARK WATERMARK WATERM
+RMARK WATERMARK WATERMARK WATERMARK W
+TERMARK WATERMARK WATERMARK WATERMARK WATERM
+WATERMARK WATERMARK WATERMARK WATERMARK WAT
+RK WATERMARK WATERMARK WATERMARK WATERMARK W
+MARK WATERMARK WATERMARK WATERMARK WATERMAR
+ERMARK WATERMARK WATERMARK WATERMARK WATERM
+WATERMARK WATERMARK WATERMARK WATERMARK WATE
+K WATERMARK WATERMARK WATERMARK WATERMARK W
+--- Page 26 ---
+Duplicate detection foundation.
+Member 3:
+Upload interface.
+Evidence list.
+Integrity result screens.
+Deliverable: Working evidence workflow.
+MILESTONE 3 – AI INTELLIGENCE
+Member 1:
+Image analysis.
+Threat detection.
+Threat assessment.
+Video analysis prototype.
+Member 2:
+Analysis APIs.
+Result persistence.
+Background processing if necessary.
+Member 3:
+Scanner interface.
+Analysis results.
+Threat assessment interface.
+Deliverable: Working AI analysis workflow.
+MILESTONE 4 – VICTIM RESPONSE
+Member 1:
+AI text assistance and structured output support.
+Member 2:
+Complaint-related data APIs.
+Evidence associations.
+Member 3:
+A
+RMARK WA
+ATERMARK WATERMA
+WATERMARK WATERMARK W
+RK WATERMARK WATERMARK WATERM
+RMARK WATERMARK WATERMARK WATERMARK W
+TERMARK WATERMARK WATERMARK WATERMARK WATERM
+WATERMARK WATERMARK WATERMARK WATERMARK WAT
+RK WATERMARK WATERMARK WATERMARK WATERMARK W
+MARK WATERMARK WATERMARK WATERMARK WATERMAR
+ERMARK WATERMARK WATERMARK WATERMARK WATERM
+WATERMARK WATERMARK WATERMARK WATERMARK WATE
+K WATERMARK WATERMARK WATERMARK WATERMARK W
+--- Page 27 ---
+Complaint editor.
+PDF workflow.
+Reporting assistant.
+Multilingual support.
+Deliverable: Working complaint and reporting workflow.
+MILESTONE 5 – CASE MANAGEMENT
+Member 1:
+AI result consistency checks.
+Member 2:
+Case tracking.
+Timeline.
+Follow-up APIs.
+Member 3:
+Case tracking interface.
+Insights dashboard.
+Deliverable: Complete case management workflow.
+MILESTONE 6 – ADVANCED INNOVATIONS
+Member 1:
+Model evaluation improvements.
+Advanced media analysis.
+Member 2:
+Perceptual duplicate detection.
+Provenance metadata integration.
+Advanced security.
+Member 3:
+Evidence relationship graph.
+Advanced multilingual UX.
+Privacy-first interface improvements.
+A
+RMARK WA
+ATERMARK WATERMA
+WATERMARK WATERMARK W
+RK WATERMARK WATERMARK WATERM
+RMARK WATERMARK WATERMARK WATERMARK W
+TERMARK WATERMARK WATERMARK WATERMARK WATERM
+WATERMARK WATERMARK WATERMARK WATERMARK WAT
+RK WATERMARK WATERMARK WATERMARK WATERMARK W
+MARK WATERMARK WATERMARK WATERMARK WATERMAR
+ERMARK WATERMARK WATERMARK WATERMARK WATERM
+WATERMARK WATERMARK WATERMARK WATERMARK WATE
+K WATERMARK WATERMARK WATERMARK WATERMARK W
+--- Page 28 ---
+Deliverable: Differentiating innovation features.
+MILESTONE 7 – FINAL TESTING AND DEPLOYMENT
+ALL MEMBERS
+Tasks:
+Integration tests.
+AI evaluation.
+Security testing.
+UI testing.
+Performance testing.
+Docker configuration.
+Deployment.
+Demonstration preparation.
+Documentation.
+Deliverable: Complete SafeHER prototype.
+9. CODING STANDARDS AND GIT WORKFLOW
+Repository Structure
+The exact structure will be finalized after the ZIP audit.
+Proposed target structure:
+safeher/
+│ 
+├ ─ ─  frontend/
+│ 
+├ ─ ─  backend/
+│ 
+├ ─ ─  ai_engine/
+│ 
+├ ─ ─  database/
+│ 
+├ ─ ─  storage/
+│ 
+├ ─ ─  tests/
+│ 
+├ ─ ─  docs/
+A
+RMARK WA
+ATERMARK WATERMA
+WATERMARK WATERMARK W
+RK WATERMARK WATERMARK WATERM
+RMARK WATERMARK WATERMARK WATERMARK W
+TERMARK WATERMARK WATERMARK WATERMARK WATERM
+WATERMARK WATERMARK WATERMARK WATERMARK WAT
+RK WATERMARK WATERMARK WATERMARK WATERMARK W
+MARK WATERMARK WATERMARK WATERMARK WATERMAR
+ERMARK WATERMARK WATERMARK WATERMARK WATERM
+WATERMARK WATERMARK WATERMARK WATERMARK WATE
+K WATERMARK WATERMARK WATERMARK WATERMARK W
+--- Page 29 ---
+│ 
+├ ─ ─  scripts/
+│ 
+├ ─ ─  docker/
+│ 
+├ ─ ─  .env.example
+├ ─ ─  .gitignore
+├ ─ ─  README.md
+└ ─ ─  docker-compose.yml
+Git Branch Strategy
+main
+develop
+feature/member1-deepfake
+feature/member1-threat-ai
+feature/member2-evidence
+feature/member2-security
+feature/member2-case-api
+feature/member2-duplicate
+feature/member3-frontend
+feature/member3-complaint
+feature/member3-reporting
+feature/member3-dashboard
+Commit Convention
+feat: add deepfake image analysis
+fix: correct evidence hash verification
+test: add threat assessment tests
+docs: update API documentation
+security: restrict evidence access
+refactor: separate AI inference services
+Pull Request Requirements
+Every pull request must include:
+A
+RMARK WA
+ATERMARK WATERMA
+WATERMARK WATERMARK W
+RK WATERMARK WATERMARK WATERM
+RMARK WATERMARK WATERMARK WATERMARK W
+TERMARK WATERMARK WATERMARK WATERMARK WATERM
+WATERMARK WATERMARK WATERMARK WATERMARK WAT
+RK WATERMARK WATERMARK WATERMARK WATERMARK W
+MARK WATERMARK WATERMARK WATERMARK WATERMAR
+ERMARK WATERMARK WATERMARK WATERMARK WATERM
+WATERMARK WATERMARK WATERMARK WATERMARK WATE
+K WATERMARK WATERMARK WATERMARK WATERMARK W
+--- Page 30 ---
+1. What was implemented?
+2. Which module was modified?
+3. Which files were changed?
+4. What tests were executed?
+5. What were the test results?
+6. Does it affect another member's module?
+7. Are API contracts unchanged or updated?
+10. TESTING OWNERSHIP
+Test Primary responsibility
+Deepfake model evaluation Member 1
+Threat model evaluation Member 1
+AI output validation Member 1
+Evidence upload tests Member 2
+SHA-256 tests Member 2
+Authentication tests Member 2
+Authorization tests Member 2
+Database tests Member 2
+Duplicate detection testsMember 2
+UI component tests Member 3
+Form validation tests Member 3
+Responsive design tests Member 3
+Complaint workflow testsMember 3
+End-to-end integration testsAll
+A
+RMARK WA
+ATERMARK WATERMA
+WATERMARK WATERMARK W
+RK WATERMARK WATERMARK WATERM
+RMARK WATERMARK WATERMARK WATERMARK W
+TERMARK WATERMARK WATERMARK WATERMARK WATERM
+WATERMARK WATERMARK WATERMARK WATERMARK WAT
+RK WATERMARK WATERMARK WATERMARK WATERMARK W
+MARK WATERMARK WATERMARK WATERMARK WATERMAR
+ERMARK WATERMARK WATERMARK WATERMARK WATERM
+WATERMARK WATERMARK WATERMARK WATERMARK WATE
+K WATERMARK WATERMARK WATERMARK WATERMARK W
+--- Page 31 ---
+Test Primary responsibility
+Security review All, coordinated by Member 2
+Final demonstration testingAll
+11. DEFINITION OF DONE
+A module is not completed simply because its code exists.
+Each module must satisfy the following conditions:
+1. Functionality implemented.
+2. Input validation implemented.
+3. Error handling implemented.
+4. Required API contract documented.
+5. Unit tests written.
+6. Integration tested.
+7. Security requirements checked.
+8. Documentation updated.
+9. Git changes committed.
+10. Demonstrated working in the shared application.
+12. TEAM COMMUNICATION AND DAILY
+REPORTING
+Each member must provide a short daily development report.
+Daily Update Template
+Member:
+Date:
+Module:
+Tasks completed:
+A
+RMARK WA
+ATERMARK WATERMA
+WATERMARK WATERMARK W
+RK WATERMARK WATERMARK WATERM
+RMARK WATERMARK WATERMARK WATERMARK W
+TERMARK WATERMARK WATERMARK WATERMARK WATERM
+WATERMARK WATERMARK WATERMARK WATERMARK WAT
+RK WATERMARK WATERMARK WATERMARK WATERMARK W
+MARK WATERMARK WATERMARK WATERMARK WATERMAR
+ERMARK WATERMARK WATERMARK WATERMARK WATERM
+WATERMARK WATERMARK WATERMARK WATERMARK WATE
+K WATERMARK WATERMARK WATERMARK WATERMARK W
+--- Page 32 ---
+Tasks currently in progress:
+Files or components changed:
+Tests executed:
+Test results:
+Integration completed:
+Problems encountered:
+Support required:
+Next development task:
+Weekly Integration Meeting
+The team should review:
+Module completion.
+API compatibility.
+Bugs.
+Integration failures.
+Model performance.
+Security issues.
+Remaining tasks.
+Next milestone.
+13. FINAL INDIVIDUAL DELIVERABLES
+MEMBER 1 – AI/ML
+Must submit:
+1. Deepfake detection implementation.
+2. Threat detection implementation.
+3. Threat assessment engine.
+4. Model configuration.
+5. Dataset documentation.
+6. AI evaluation report.
+7. Inference API documentation.
+A
+RMARK WA
+ATERMARK WATERMA
+WATERMARK WATERMARK W
+RK WATERMARK WATERMARK WATERM
+RMARK WATERMARK WATERMARK WATERMARK W
+TERMARK WATERMARK WATERMARK WATERMARK WATERM
+WATERMARK WATERMARK WATERMARK WATERMARK WAT
+RK WATERMARK WATERMARK WATERMARK WATERMARK W
+MARK WATERMARK WATERMARK WATERMARK WATERMAR
+ERMARK WATERMARK WATERMARK WATERMARK WATERM
+WATERMARK WATERMARK WATERMARK WATERMARK WATE
+K WATERMARK WATERMARK WATERMARK WATERMARK W
+--- Page 33 ---
+8. AI test results.
+9. Model limitations documentation.
+MEMBER 2 – BACKEND AND SECURITY
+Must submit:
+1. Backend source code.
+2. Database schema.
+3. Database migrations.
+4. Evidence Vault.
+5. SHA-256 implementation.
+6. Duplicate detection.
+7. Authentication and authorization.
+8. Case tracking APIs.
+9. Security documentation.
+10. API documentation.
+11. Backend test report.
+MEMBER 3 – FRONTEND AND PRODUCT
+Must submit:
+1. Complete frontend source code.
+2. UI design system.
+3. Landing page.
+4. All module interfaces.
+5. Complaint generation workflow.
+6. Reporting assistant.
+7. Multilingual interface.
+8. Case dashboard.
+9. Responsive design.
+10. Frontend test report.
+11. User guide.
+SHARED FINAL DELIVERABLES
+All three members must contribute to:
+Integrated SafeHER application.
+Architecture documentation.
+End-to-end test report.
+A
+RMARK WA
+ATERMARK WATERMA
+WATERMARK WATERMARK W
+RK WATERMARK WATERMARK WATERM
+RMARK WATERMARK WATERMARK WATERMARK W
+TERMARK WATERMARK WATERMARK WATERMARK WATERM
+WATERMARK WATERMARK WATERMARK WATERMARK WAT
+RK WATERMARK WATERMARK WATERMARK WATERMARK W
+MARK WATERMARK WATERMARK WATERMARK WATERMAR
+ERMARK WATERMARK WATERMARK WATERMARK WATERM
+WATERMARK WATERMARK WATERMARK WATERMARK WATE
+K WATERMARK WATERMARK WATERMARK WATERMARK W
+--- Page 34 ---
+Security and privacy documentation.
+Deployment instructions.
+Hackathon presentation.
+Live demonstration.
+Final project report.
+14. FINAL TEAM SUCCESS CRITERIA
+SafeHER will be considered ready for the hackathon demonstration when:
+1. All three members' modules are integrated.
+2. A user can create an incident.
+3. Evidence can be uploaded and preserved.
+4. SHA-256 verification works.
+5. Suspicious media can be analyzed.
+6. Threat assessment produces an explainable result.
+7. Complaints can be generated and edited.
+8. Official reporting guidance is available.
+9. A submission can be recorded and tracked.
+10. Duplicate detection works.
+11. English, Kannada and Hindi support is demonstrated.
+12. Privacy and access controls are tested.
+13. The dashboard uses actual application data.
+14. The full demonstration works without hardcoded success results.
+15. All claims about AI performance are supported by testing.
+FINAL TEAM DIRECTIVE
+SafeHER must be developed as ONE integrated product.
+Member 1 builds the intelligence.
+Member 2 builds the secure infrastructure and evidence system.
+Member 3 builds the user experience and victim response workflow.
+All three members are responsible for integration, quality, testing and final delivery.
+A
+RMARK WA
+ATERMARK WATERMA
+WATERMARK WATERMARK W
+RK WATERMARK WATERMARK WATERM
+RMARK WATERMARK WATERMARK WATERMARK W
+TERMARK WATERMARK WATERMARK WATERMARK WATERM
+WATERMARK WATERMARK WATERMARK WATERMARK WAT
+RK WATERMARK WATERMARK WATERMARK WATERMARK W
+MARK WATERMARK WATERMARK WATERMARK WATERMAR
+ERMARK WATERMARK WATERMARK WATERMARK WATERM
+WATERMARK WATERMARK WATERMARK WATERMARK WATE
+K WATERMARK WATERMARK WATERMARK WATERMARK W
+--- Page 35 ---
+The ultimate objective is not to finish three separate modules. It is to deliver one complete,
+reliable, privacy-first SafeHER platform that helps people move from digital abuse detection
+to organized evidence and informed reporting.
+END OF TEAM WORK DISTRIBUTION DOCUMENT
+A
+RMARK WA
+ATERMARK WATERMA
+WATERMARK WATERMARK W
+RK WATERMARK WATERMARK WATERM
+RMARK WATERMARK WATERMARK WATERMARK W
+TERMARK WATERMARK WATERMARK WATERMARK WATERM
+WATERMARK WATERMARK WATERMARK WATERMARK WAT
+RK WATERMARK WATERMARK WATERMARK WATERMARK W
+MARK WATERMARK WATERMARK WATERMARK WATERMAR
+ERMARK WATERMARK WATERMARK WATERMARK WATERM
+WATERMARK WATERMARK WATERMARK WATERMARK WATE
+K WATERMARK WATERMARK WATERMARK WATERMARK W

@@ -1,0 +1,6 @@
+# Full Project Audit (`C:\Projects\SafeHER\VSB\SafeHER`)
+
+- **Branch**: `feature/safeher-complete-product` (branched from `feature/safeher-open-source-integration` -> `feature/safeher-complete-remediation` @ `2be34a8`)
+- **Backend**: FastAPI (`app.py`, `auth.py`, `db.py`, `schemas.py`), `backend/security/` (AES-256-GCM + AAD + envelope DEK/KEK, ClamAV `INSTREAM` + heuristic fallback), `backend/ai/` (`c2pa_service.py`, `face_detection.py`, `models/model_a.py`, `models/model_b.py`, `nlp/`, `tampering_localization.py`), `backend/forensics/` (`case_service.py`, `graph_service.py`, `timeline_service.py`, `metadata_service.py`, `router.py`).
+- **Frontend**: React 19 + TypeScript + Vite 8 + Tailwind CSS, 17 routes, i18n (`en`, `hi`, `kn`), Quick Exit, Emergency Drawer, Fake Call, Case Workspace, Evidence Vault (with Custody Inspector + Forensic Metadata), Forensics pages.
+- **Infrastructure**: `backend/requirements.txt` (completed), `backend/Dockerfile`, `frontend/Dockerfile`, `frontend/nginx.conf` (CSP hardened), `docker-compose.prod.yml` (`SAFEHER_KEK_B64` fixed), `.github/workflows/ci.yml` (Flake8, Bandit, Pytest, Vitest, Build, Trivy, Syft), `.github/workflows/scorecard.yml` (OpenSSF Scorecard).

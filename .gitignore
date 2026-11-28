@@ -1,43 +1,15 @@
-# Environment & Secrets
+node_modules/
+**/node_modules/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
 .env
 .env.*
 !.env.example
-
-# Python & Backend Runtime
-__pycache__/
-*.py[cod]
-.pytest_cache/
-.mypy_cache/
-.ruff_cache/
-.hypothesis/
-backend/safeher.db
-backend/safeher.db-wal
-backend/safeher.db-shm
-*.db
-backend/storage/
-
-# Node & Frontend Build
-frontend/node_modules/
-frontend/dist/
-node_modules/
 dist/
-.vite/
-*.tsbuildinfo
-
-# Logs, Archives & Generated Artifacts
-*.log
-*.zip
-*.tar.gz
-sbom.json
-.DS_Store
-Thumbs.db
-
-# Large AI Model Checkpoints (exceeds GitHub 100MB limit; keep models/README.md)
-models/*.pth
-models/*.pth.tar
-*.pth
-*.pth.tar
-*.pt
-*.onnx
-*.safetensors
-*.bak
+build/
+.next/
+coverage/
+SAFEHER_DUPLICATE_QUARANTINE/
+SAFEHER-BACKUPS/
